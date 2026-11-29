@@ -1,44 +1,24 @@
 {
   "site": "marketing",
-  "run_at": "2026-11-28T03:03:55.971694+00:00",
+  "run_at": "2026-11-29T03:00:17.667474+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 78,
-    "bounded_content_check": 3
+    "jobicy_status_endpoint": 93,
+    "bounded_content_check": 8
   },
   "carried": [],
   "archived": [
     {
-      "id": "meewerk-stage-marketing-communicatie-heras-b-v-meewerk-stage-marketing-communicatie-oirsch",
+      "id": "senior-crm-lifecycle-analyst-b2c-marketing-automation-all-ge-senior-crm-lifecycle-analyst-",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "stageopdracht-video-content-creator-noldus-stageopdracht-video-content-creator-wageningen-",
+      "id": "working-student-global-brand-all-genders-tonies-working-student-global-brand-all-genders-d",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "customer-marketing-manager-emea-horizon3ai-customer-marketing-manager-emea-amsterdam-38580",
+      "id": "online-marketing-manager-m-w-d-my-humancapital-gmbh-online-marketing-manager-munich-126159",
       "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "marketing-operations-deepjudge-marketing-operations-zurich-79629",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "marketing-intern-events-community-anybotics-marketing-intern-events-community-zurich-42487",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "werkstudent-praktikant-m-w-d-growth-marketing-content-strive-werkstudent-praktikant-growth",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "werkstudent-in-marketing-m-w-d-volt-venture-gmbh-werkstudent-in-marketing-munster-489233",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "praktikant-m-w-d-rpa-automatisierung-im-marketing-vollzeit-r-praktikant-rpa-automatisierun",
-      "reason": "absent from fresh fetch and verification stale"
     },
     {
       "id": "social-media-specialist-digisay-b31b6c16",
@@ -51,32 +31,32 @@
     {
       "id": "digital-marketing-specialist-supercommerce-b099237b",
       "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "senior-field-marketing-manager-events-harness-156221",
-      "reason": "jobicy status endpoint: closed"
     }
   ],
   "excluded": [
+    {
+      "id": "sr-technical-marketing-manager-alliances-competitive-strateg-151687",
+      "reason": "relevance_duties_unconfirmed"
+    },
     {
       "id": "product-marketing-agents-elevenlabs-164502",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 62,
+  "prev_jobicy_status_checked": 69,
   "counts": {
-    "publishable": 84,
-    "prev": 76,
-    "fresh": 81,
+    "publishable": 104,
+    "prev": 84,
+    "fresh": 101,
     "carried": 0,
-    "archived": 12,
-    "excluded": 1
+    "archived": 6,
+    "excluded": 2
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 142,
-      "fresh_success": 13
+      "eligible": 162,
+      "fresh_success": 18
     }
   },
   "publication_gate": {
@@ -93,8 +73,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 360,
-      "arbeitnow": 874
+      "jobicy": 356,
+      "arbeitnow": 883
     }
   },
   "build_sha256_16": null,
