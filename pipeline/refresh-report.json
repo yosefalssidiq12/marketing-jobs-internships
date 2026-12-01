@@ -1,44 +1,40 @@
 {
   "site": "marketing",
-  "run_at": "2026-11-30T03:15:03.959454+00:00",
+  "run_at": "2026-12-01T04:14:56.590989+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 101,
-    "bounded_content_check": 7
+    "jobicy_status_endpoint": 104,
+    "bounded_content_check": 11
   },
   "carried": [],
   "archived": [
     {
-      "id": "social-media-content-creation-pflichtpraktikum-gethr-social-media-content-creation-pflicht",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "influencer-marketing-manager-m-w-d-nature-heart-nem-gmbh-influencer-marketing-manager-nidd",
+      "reason": "carried verification older than 0d"
     },
     {
-      "id": "praktikant-in-brand-product-marketing-m-w-d-amperecloud-gmbh-praktikantin-brand-product-ma",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "pflichtpraktikant-m-w-d-im-bereich-marketing-emn-europ-ische-pflichtpraktikant-im-bereich-",
+      "reason": "carried verification older than 0d"
     },
     {
-      "id": "pflichtpraktikum-content-marketing-medical-writing-m-w-d-get-pflichtpraktikum-content-mark",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "werkstudent-in-marketing-content-m-w-d-prospeum-gmbh-werkstudentin-marketing-content-hallb",
+      "reason": "carried verification older than 0d"
     },
     {
-      "id": "medical-research-content-marketing-m-w-d-praktikum-gethr-medical-research-content-marketin",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "brand-designer-pflichtpraktikant-m-w-d-deerstreet-experience-brand-designer-pflichtpraktik",
+      "reason": "carried verification older than 0d"
     },
     {
-      "id": "marketing-manager-in-dach-campus-arzt-rztin-in-vollzeit-ambo-marketing-managerin-dach-camp",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "multimedia-redakteur-m-w-d-f-r-unser-content-marketing-team--multimedia-redakteur-fur-unse",
+      "reason": "carried verification older than 0d"
     },
     {
-      "id": "digital-content-creator-f-m-d-focused-digital-content-creator-berlin-93617",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "senior-product-marketing-manager-canonical-managed-posts-senior-product-marketing-manager-",
+      "reason": "carried verification older than 0d"
     },
     {
-      "id": "commercial-growth-lead-german-speaking-the-global-talent-co-commercial-growth-lead-german-",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "b2b-marketing-manager-m-w-d-leadgenerierung-f-r-shopify-e-co-b2b-marketing-manager-leadgen",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "senior-communications-manager-analyst-relations-canonical-ma-senior-communications-manager",
+      "reason": "carried verification older than 0d"
     },
     {
       "id": "social-media-specialist-digisay-b31b6c16",
@@ -53,42 +49,25 @@
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-director-paid-search-wpromote-163509",
+      "id": "senior-manager-of-marketing-operations-proof-156401",
       "reason": "jobicy status endpoint: closed"
     }
   ],
-  "excluded": [
-    {
-      "id": "werkstudent-affiliate-marketing-partner-management-m-w-d-nat-werkstudent-affiliate-marketi",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "storemanager-all-genders-lifestyle-brand-fl-chenhelden-kg-storemanager-all-genders-lifesty",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "storemanager-all-genders-lifestyle-brand-fl-chenhelden-kg-storemanager-all-genders-lifesty",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "storemanager-all-genders-lifestyle-brand-outlet-fl-chenhelde-storemanager-all-genders-life",
-      "reason": "relevance_duties_unconfirmed"
-    }
-  ],
+  "excluded": [],
   "errors": [],
-  "prev_jobicy_status_checked": 87,
+  "prev_jobicy_status_checked": 95,
   "counts": {
-    "publishable": 111,
-    "prev": 104,
-    "fresh": 108,
+    "publishable": 118,
+    "prev": 111,
+    "fresh": 115,
     "carried": 0,
-    "archived": 12,
-    "excluded": 4
+    "archived": 11,
+    "excluded": 0
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 117,
-      "fresh_success": 21
+      "eligible": 136,
+      "fresh_success": 26
     }
   },
   "publication_gate": {
@@ -105,8 +84,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 360,
-      "arbeitnow": 892
+      "jobicy": 372,
+      "arbeitnow": 871
     }
   },
   "build_sha256_16": null,
@@ -115,7 +94,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 35,
+    "eligible": 37,
     "promoted": 3,
     "folded": 3,
     "dropped": 0,
