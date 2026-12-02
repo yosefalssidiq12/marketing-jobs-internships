@@ -1,40 +1,56 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-01T04:14:56.590989+00:00",
+  "run_at": "2026-12-02T04:30:22.102950+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 104,
-    "bounded_content_check": 11
+    "jobicy_status_endpoint": 118,
+    "bounded_content_check": 13
   },
   "carried": [],
   "archived": [
     {
-      "id": "influencer-marketing-manager-m-w-d-nature-heart-nem-gmbh-influencer-marketing-manager-nidd",
-      "reason": "carried verification older than 0d"
+      "id": "senior-paid-media-manager-in-m-w-d-we-are-social-1-senior-paid-media-managerin-berlin-4436",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "pflichtpraktikant-m-w-d-im-bereich-marketing-emn-europ-ische-pflichtpraktikant-im-bereich-",
-      "reason": "carried verification older than 0d"
+      "id": "senior-influencer-marketing-manager-m-w-d-jobgether-senior-influencer-marketing-manager-ge",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "werkstudent-in-marketing-content-m-w-d-prospeum-gmbh-werkstudentin-marketing-content-hallb",
-      "reason": "carried verification older than 0d"
+      "id": "werkstudent-in-marketing-growth-toysreloved-werkstudentin-marketing-growth-berlin-186320",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "brand-designer-pflichtpraktikant-m-w-d-deerstreet-experience-brand-designer-pflichtpraktik",
-      "reason": "carried verification older than 0d"
+      "id": "social-media-manager-content-creator-m-w-d-teilzeit-inklusiv-social-media-manager-content-",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "multimedia-redakteur-m-w-d-f-r-unser-content-marketing-team--multimedia-redakteur-fur-unse",
-      "reason": "carried verification older than 0d"
+      "id": "seo-consultant-e-commerce-m-w-d-webmatch-gmbh-seo-consultant-e-commerce-cologne-25359",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-product-marketing-manager-canonical-managed-posts-senior-product-marketing-manager-",
-      "reason": "carried verification older than 0d"
+      "id": "senior-social-media-manager-m-w-d-new-flag-gmbh-senior-social-media-manager-munich-373392",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-communications-manager-analyst-relations-canonical-ma-senior-communications-manager",
-      "reason": "carried verification older than 0d"
+      "id": "senior-social-media-manager-in-m-w-d-realstudio-gmbh-senior-social-media-managerin-berlin-",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-performance-marketing-manager-m-w-d-headstart-collect-senior-performance-marketing-",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "praktikant-influencer-marketing-m-w-d-tretmann-praktikant-influencer-marketing-aachen-2532",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "performance-marketer-m-w-d-tiktok-meta-ads-realstudio-gmbh-performance-marketer-tiktok-met",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "brand-visual-performance-designer-all-genders-yummy-brand-visual-performance-designer-all-",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
       "id": "social-media-specialist-digisay-b31b6c16",
@@ -47,27 +63,23 @@
     {
       "id": "digital-marketing-specialist-supercommerce-b099237b",
       "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "senior-manager-of-marketing-operations-proof-156401",
-      "reason": "jobicy status endpoint: closed"
     }
   ],
   "excluded": [],
   "errors": [],
-  "prev_jobicy_status_checked": 95,
+  "prev_jobicy_status_checked": 97,
   "counts": {
-    "publishable": 118,
-    "prev": 111,
-    "fresh": 115,
+    "publishable": 134,
+    "prev": 118,
+    "fresh": 131,
     "carried": 0,
-    "archived": 11,
+    "archived": 14,
     "excluded": 0
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 136,
-      "fresh_success": 26
+      "eligible": 163,
+      "fresh_success": 29
     }
   },
   "publication_gate": {
@@ -84,8 +96,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 372,
-      "arbeitnow": 871
+      "jobicy": 375,
+      "arbeitnow": 767
     }
   },
   "build_sha256_16": null,
@@ -94,7 +106,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 37,
+    "eligible": 38,
     "promoted": 3,
     "folded": 3,
     "dropped": 0,
