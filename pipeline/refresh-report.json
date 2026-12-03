@@ -1,55 +1,63 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-02T04:30:22.102950+00:00",
+  "run_at": "2026-12-03T04:36:14.281764+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 118,
-    "bounded_content_check": 13
+    "jobicy_status_endpoint": 135,
+    "bounded_content_check": 5
   },
   "carried": [],
   "archived": [
     {
-      "id": "senior-paid-media-manager-in-m-w-d-we-are-social-1-senior-paid-media-managerin-berlin-4436",
+      "id": "working-student-marketing-event-support-f-m-d-eleqtron-gmbh-working-student-marketing-even",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-influencer-marketing-manager-m-w-d-jobgether-senior-influencer-marketing-manager-ge",
+      "id": "working-student-content-creation-design-f-m-d-eleqtron-gmbh-working-student-content-creati",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "werkstudent-in-marketing-growth-toysreloved-werkstudentin-marketing-growth-berlin-186320",
+      "id": "werkstudent-content-marketing-m-w-d-brainershub-gmbh-werkstudent-content-marketing-berlin-",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "social-media-manager-content-creator-m-w-d-teilzeit-inklusiv-social-media-manager-content-",
+      "id": "senior-events-growth-manager-platform-engineering-masters-senior-events-growth-manager-ber",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "seo-consultant-e-commerce-m-w-d-webmatch-gmbh-seo-consultant-e-commerce-cologne-25359",
+      "id": "performance-marketing-manager-m-w-d-cyrus-digital-gmbh-performance-marketing-manager-munic",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-social-media-manager-m-w-d-new-flag-gmbh-senior-social-media-manager-munich-373392",
+      "id": "marketing-manager-maternity-cover-babelforce-gmbh-marketing-manager-maternity-cover-berlin",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-social-media-manager-in-m-w-d-realstudio-gmbh-senior-social-media-managerin-berlin-",
+      "id": "junior-growth-marketing-manager-m-w-d-cyrus-digital-gmbh-junior-growth-marketing-manager-m",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-performance-marketing-manager-m-w-d-headstart-collect-senior-performance-marketing-",
+      "id": "junior-digital-marketing-manager-cyrus-digital-gmbh-junior-digital-marketing-manager-munic",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "praktikant-influencer-marketing-m-w-d-tretmann-praktikant-influencer-marketing-aachen-2532",
+      "id": "head-of-performance-marketing-w-m-x-inspyr-gmbh-drink-paint-head-of-performance-marketing-",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "performance-marketer-m-w-d-tiktok-meta-ads-realstudio-gmbh-performance-marketer-tiktok-met",
+      "id": "head-of-brand-marketing-m-w-d-jordan-oliven-l-gmbh-head-of-brand-marketing-solingen-495011",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "brand-visual-performance-designer-all-genders-yummy-brand-visual-performance-designer-all-",
+      "id": "content-creator-designer-e-commerce-m-w-d-loumaxx-gmbh-content-creator-designer-e-commerce",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "category-marketing-manager-all-genders-sunday-natural-category-marketing-manager-all-gende",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "b2b-product-marketing-lead-supply-getyourguide-b2b-product-marketing-lead-supply-berlin-32",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
@@ -67,19 +75,19 @@
   ],
   "excluded": [],
   "errors": [],
-  "prev_jobicy_status_checked": 97,
+  "prev_jobicy_status_checked": 109,
   "counts": {
-    "publishable": 134,
-    "prev": 118,
-    "fresh": 131,
+    "publishable": 143,
+    "prev": 134,
+    "fresh": 140,
     "carried": 0,
-    "archived": 14,
+    "archived": 16,
     "excluded": 0
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 163,
-      "fresh_success": 29
+      "eligible": 149,
+      "fresh_success": 20
     }
   },
   "publication_gate": {
@@ -96,8 +104,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 375,
-      "arbeitnow": 767
+      "jobicy": 392,
+      "arbeitnow": 760
     }
   },
   "build_sha256_16": null,
