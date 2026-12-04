@@ -1,64 +1,40 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-03T04:36:14.281764+00:00",
+  "run_at": "2026-12-04T03:45:47.706217+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 135,
-    "bounded_content_check": 5
+    "jobicy_status_endpoint": 142,
+    "bounded_content_check": 7
   },
   "carried": [],
   "archived": [
     {
-      "id": "working-student-marketing-event-support-f-m-d-eleqtron-gmbh-working-student-marketing-even",
+      "id": "werkstudent-in-marketing-m-w-d-oikana-gmbh-werkstudent-in-marketing-kiel-244284",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "working-student-content-creation-design-f-m-d-eleqtron-gmbh-working-student-content-creati",
+      "id": "sr-growth-marketing-manager-a-oviva-sr-growth-marketing-manager-a-berlin-484217",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "werkstudent-content-marketing-m-w-d-brainershub-gmbh-werkstudent-content-marketing-berlin-",
+      "id": "sr-art-director-brand-design-a-oviva-sr-art-director-brand-design-a-berlin-470097",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-events-growth-manager-platform-engineering-masters-senior-events-growth-manager-ber",
+      "id": "marketing-manager-dach-light-inc-marketing-manager-dach-munich-95211",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "performance-marketing-manager-m-w-d-cyrus-digital-gmbh-performance-marketing-manager-munic",
+      "id": "digital-sales-marketing-manager-m-w-d-certex-hebetechnik-gmb-digital-sales-marketing-manag",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "marketing-manager-maternity-cover-babelforce-gmbh-marketing-manager-maternity-cover-berlin",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "lifecycle-marketing-automation-specialist-padsplit-151881",
+      "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "junior-growth-marketing-manager-m-w-d-cyrus-digital-gmbh-junior-growth-marketing-manager-m",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "junior-digital-marketing-manager-cyrus-digital-gmbh-junior-digital-marketing-manager-munic",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "head-of-performance-marketing-w-m-x-inspyr-gmbh-drink-paint-head-of-performance-marketing-",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "head-of-brand-marketing-m-w-d-jordan-oliven-l-gmbh-head-of-brand-marketing-solingen-495011",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "content-creator-designer-e-commerce-m-w-d-loumaxx-gmbh-content-creator-designer-e-commerce",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "category-marketing-manager-all-genders-sunday-natural-category-marketing-manager-all-gende",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "b2b-product-marketing-lead-supply-getyourguide-b2b-product-marketing-lead-supply-berlin-32",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "field-marketing-manager-asean-temporal-technologies-164522",
+      "reason": "jobicy status endpoint: closed"
     },
     {
       "id": "social-media-specialist-digisay-b31b6c16",
@@ -71,23 +47,32 @@
     {
       "id": "digital-marketing-specialist-supercommerce-b099237b",
       "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-director-integrated-marketing-life360-163779",
+      "reason": "jobicy status endpoint: closed"
     }
   ],
-  "excluded": [],
+  "excluded": [
+    {
+      "id": "product-marketing-manager-us-remote-eleos-health-166671",
+      "reason": "relevance_duties_unconfirmed"
+    }
+  ],
   "errors": [],
-  "prev_jobicy_status_checked": 109,
+  "prev_jobicy_status_checked": 121,
   "counts": {
-    "publishable": 143,
-    "prev": 134,
-    "fresh": 140,
+    "publishable": 152,
+    "prev": 143,
+    "fresh": 149,
     "carried": 0,
-    "archived": 16,
-    "excluded": 0
+    "archived": 11,
+    "excluded": 1
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 149,
-      "fresh_success": 20
+      "eligible": 160,
+      "fresh_success": 19
     }
   },
   "publication_gate": {
@@ -104,8 +89,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 392,
-      "arbeitnow": 760
+      "jobicy": 393,
+      "arbeitnow": 880
     }
   },
   "build_sha256_16": null,
@@ -114,7 +99,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 38,
+    "eligible": 39,
     "promoted": 3,
     "folded": 3,
     "dropped": 0,
