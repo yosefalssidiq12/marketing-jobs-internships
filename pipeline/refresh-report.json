@@ -1,39 +1,47 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-04T03:45:47.706217+00:00",
+  "run_at": "2026-12-05T03:13:26.060309+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 142,
-    "bounded_content_check": 7
+    "jobicy_status_endpoint": 161,
+    "bounded_content_check": 10
   },
   "carried": [],
   "archived": [
     {
-      "id": "werkstudent-in-marketing-m-w-d-oikana-gmbh-werkstudent-in-marketing-kiel-244284",
+      "id": "senior-growth-marketing-manager-d-f-m-taxfix-senior-growth-marketing-manager-berlin-418060",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "praktikum-influencer-marketing-m-w-d-tretmann-praktikum-influencer-marketing-berlin-21555",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "werkstudent-influencer-marketing-m-w-d-tretmann-werkstudent-influencer-marketing-berlin-61",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "performance-marketing-manager-m-w-d-prop-trading-e-commerce--performance-marketing-manager",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "sr-growth-marketing-manager-a-oviva-sr-growth-marketing-manager-a-berlin-484217",
+      "id": "marketingleitung-m-w-d-bit-informationssysteme-gmbh-marketingleitung-wendelsheim-295565",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "sr-art-director-brand-design-a-oviva-sr-art-director-brand-design-a-berlin-470097",
+      "id": "head-of-marketing-swarmaero-remote-head-of-marketing-243227",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "marketing-manager-dach-light-inc-marketing-manager-dach-munich-95211",
+      "id": "freelancer-m-w-d-organic-social-media-content-creative-hurra-freelancer-organic-social-med",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "digital-sales-marketing-manager-m-w-d-certex-hebetechnik-gmb-digital-sales-marketing-manag",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "lifecycle-marketing-automation-specialist-padsplit-151881",
+      "id": "senior-data-scientist-marketing-ura-157480",
       "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "field-marketing-manager-asean-temporal-technologies-164522",
+      "id": "account-executive-influencer-marketing-acceleration-partners-157442",
       "reason": "jobicy status endpoint: closed"
     },
     {
@@ -49,30 +57,42 @@
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-director-integrated-marketing-life360-163779",
+      "id": "senior-developer-marketing-manager-social-content-1password-156806",
+      "reason": "jobicy status endpoint: closed"
+    },
+    {
+      "id": "marketing-specialist-public-sector-federal-sled-deleteme-153788",
       "reason": "jobicy status endpoint: closed"
     }
   ],
   "excluded": [
     {
-      "id": "product-marketing-manager-us-remote-eleos-health-166671",
+      "id": "senior-field-marketing-manager-public-sector-serval-166953",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "head-of-marketing-remote-usa-formic-158667",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "field-marketing-manager-france-f-m-d-apaleo-field-marketing-manager-france-104523",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 121,
+  "prev_jobicy_status_checked": 136,
   "counts": {
-    "publishable": 152,
-    "prev": 143,
-    "fresh": 149,
+    "publishable": 174,
+    "prev": 152,
+    "fresh": 171,
     "carried": 0,
-    "archived": 11,
-    "excluded": 1
+    "archived": 14,
+    "excluded": 3
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 160,
-      "fresh_success": 19
+      "eligible": 135,
+      "fresh_success": 25
     }
   },
   "publication_gate": {
@@ -89,8 +109,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 393,
-      "arbeitnow": 880
+      "jobicy": 400,
+      "arbeitnow": 879
     }
   },
   "build_sha256_16": null,
