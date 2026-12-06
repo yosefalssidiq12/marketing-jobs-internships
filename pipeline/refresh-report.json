@@ -1,47 +1,63 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-05T03:13:26.060309+00:00",
+  "run_at": "2026-12-06T03:02:51.714512+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 161,
-    "bounded_content_check": 10
+    "jobicy_status_endpoint": 167,
+    "bounded_content_check": 7
   },
   "carried": [],
   "archived": [
     {
-      "id": "senior-growth-marketing-manager-d-f-m-taxfix-senior-growth-marketing-manager-berlin-418060",
+      "id": "brand-marketing-lead-beo-energy-brand-marketing-lead-munich-16380",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "praktikum-influencer-marketing-m-w-d-tretmann-praktikum-influencer-marketing-berlin-21555",
+      "id": "event-marketing-lead-experiential-partner-events-fal-ai-remote-event-marketing-lead-experi",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "werkstudent-influencer-marketing-m-w-d-tretmann-werkstudent-influencer-marketing-berlin-61",
+      "id": "event-marketing-manager-integrated-programs-fal-ai-remote-event-marketing-manager-integrat",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "performance-marketing-manager-m-w-d-prop-trading-e-commerce--performance-marketing-manager",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "senior-paid-social-manager-m-w-d-meta-ads-100-remote-perform-senior-paid-social-manager-me",
+      "reason": "carried verification older than 0d"
     },
     {
-      "id": "marketingleitung-m-w-d-bit-informationssysteme-gmbh-marketingleitung-wendelsheim-295565",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "senior-e-commerce-manager-cro-funnel-marketing-manager-m-w-d-senior-e-commerce-manager-cro",
+      "reason": "carried verification older than 0d"
     },
     {
-      "id": "head-of-marketing-swarmaero-remote-head-of-marketing-243227",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "senior-international-marketing-manager-m-f-d-southern-europe-senior-international-marketin",
+      "reason": "carried verification older than 0d"
     },
     {
-      "id": "freelancer-m-w-d-organic-social-media-content-creative-hurra-freelancer-organic-social-med",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "marketing-marketing-m-w-d-kanzleiwerk-gmbh-marketing-marketing-quedlinburg-328744",
+      "reason": "carried verification older than 0d"
     },
     {
-      "id": "senior-data-scientist-marketing-ura-157480",
+      "id": "head-of-social-media-creative-director-m-w-d-60-seconds-to-n-head-of-social-media-creative",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "marketing-coordinator-marketing-manager-m-w-d-g-dogan-gmbh-marketing-coordinator-marketing",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "consultant-e-seo-confirm-e-lyon-h-f-pixalione-consultante-seo-confirmee-lyon-h-f-254163",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "director-corporate-communications-and-brand-model-n-164634",
       "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "account-executive-influencer-marketing-acceleration-partners-157442",
+      "id": "b2b-marketing-france-elevenlabs-164680",
+      "reason": "jobicy status endpoint: closed"
+    },
+    {
+      "id": "senior-regional-marketing-manager-emea-upguard-164376",
       "reason": "jobicy status endpoint: closed"
     },
     {
@@ -57,42 +73,46 @@
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-developer-marketing-manager-social-content-1password-156806",
+      "id": "product-marketing-manager-lastpass-164086",
       "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "marketing-specialist-public-sector-federal-sled-deleteme-153788",
+      "id": "director-digital-marketing-magicschool-ai-164083",
       "reason": "jobicy status endpoint: closed"
     }
   ],
   "excluded": [
     {
-      "id": "senior-field-marketing-manager-public-sector-serval-166953",
+      "id": "director-product-marketing-core-experience-life360-167496",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "head-of-marketing-remote-usa-formic-158667",
+      "id": "director-marketing-technology-life360-167487",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "field-marketing-manager-france-f-m-d-apaleo-field-marketing-manager-france-104523",
+      "id": "business-development-marketing-coordinator-m-w-d-karrieremac-business-development-marketin",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "business-development-marketing-coordinator-m-w-d-karrieremac-business-development-marketin",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 136,
+  "prev_jobicy_status_checked": 144,
   "counts": {
-    "publishable": 174,
-    "prev": 152,
-    "fresh": 171,
+    "publishable": 177,
+    "prev": 174,
+    "fresh": 174,
     "carried": 0,
-    "archived": 14,
-    "excluded": 3
+    "archived": 18,
+    "excluded": 4
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 135,
-      "fresh_success": 25
+      "eligible": 156,
+      "fresh_success": 18
     }
   },
   "publication_gate": {
@@ -109,8 +129,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 400,
-      "arbeitnow": 879
+      "jobicy": 397,
+      "arbeitnow": 881
     }
   },
   "build_sha256_16": null,
@@ -119,7 +139,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 39,
+    "eligible": 29,
     "promoted": 3,
     "folded": 3,
     "dropped": 0,
