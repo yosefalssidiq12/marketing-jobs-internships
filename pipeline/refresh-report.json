@@ -1,63 +1,51 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-06T03:02:51.714512+00:00",
+  "run_at": "2026-12-07T03:12:34.902134+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 167,
-    "bounded_content_check": 7
+    "jobicy_status_endpoint": 178,
+    "bounded_content_check": 3
   },
   "carried": [],
   "archived": [
     {
-      "id": "brand-marketing-lead-beo-energy-brand-marketing-lead-munich-16380",
+      "id": "senior-product-marketing-manager-d-f-m-taxfix-senior-product-marketing-manager-berlin-3083",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "event-marketing-lead-experiential-partner-events-fal-ai-remote-event-marketing-lead-experi",
+      "id": "intern-marketing-all-genders-wemolo-intern-marketing-all-genders-munchen-426777",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "event-marketing-manager-integrated-programs-fal-ai-remote-event-marketing-manager-integrat",
-      "reason": "carried verification older than 0d"
+      "id": "werkstudent-m-w-d-content-creation-claudius-wurth-agrarberat-werkstudent-content-creation-",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-paid-social-manager-m-w-d-meta-ads-100-remote-perform-senior-paid-social-manager-me",
-      "reason": "carried verification older than 0d"
+      "id": "social-media-manager-m-w-d-iwerta-gmbh-co-kg-social-media-manager-schorndorf-218712",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-e-commerce-manager-cro-funnel-marketing-manager-m-w-d-senior-e-commerce-manager-cro",
-      "reason": "carried verification older than 0d"
+      "id": "product-marketing-manager-peec-ai-product-marketing-manager-berlin-29884",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-international-marketing-manager-m-f-d-southern-europe-senior-international-marketin",
-      "reason": "carried verification older than 0d"
+      "id": "praktikum-m-w-d-founder-s-associate-fokus-social-media-conte-praktikum-founders-associate-",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "marketing-marketing-m-w-d-kanzleiwerk-gmbh-marketing-marketing-quedlinburg-328744",
-      "reason": "carried verification older than 0d"
+      "id": "founding-growth-lead-zelara-ai-founding-growth-lead-berlin-115284",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "head-of-social-media-creative-director-m-w-d-60-seconds-to-n-head-of-social-media-creative",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "marketing-coordinator-marketing-manager-m-w-d-g-dogan-gmbh-marketing-coordinator-marketing",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "consultant-e-seo-confirm-e-lyon-h-f-pixalione-consultante-seo-confirmee-lyon-h-f-254163",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "director-corporate-communications-and-brand-model-n-164634",
+      "id": "director-of-brand-strategy-business-growth-olly-165491",
       "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "b2b-marketing-france-elevenlabs-164680",
+      "id": "digital-campaign-performance-marketing-specialist-shopfully-154280",
       "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "senior-regional-marketing-manager-emea-upguard-164376",
+      "id": "head-of-demand-generation-tremendous-165021",
       "reason": "jobicy status endpoint: closed"
     },
     {
@@ -71,14 +59,6 @@
     {
       "id": "digital-marketing-specialist-supercommerce-b099237b",
       "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "product-marketing-manager-lastpass-164086",
-      "reason": "jobicy status endpoint: closed"
-    },
-    {
-      "id": "director-digital-marketing-magicschool-ai-164083",
-      "reason": "jobicy status endpoint: closed"
     }
   ],
   "excluded": [
@@ -87,32 +67,28 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "director-marketing-technology-life360-167487",
+      "id": "assistant-marketing-f-h-stage-f-h-nb-sonymusicentertainment-assistant-marketing-f-h-stage-",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "business-development-marketing-coordinator-m-w-d-karrieremac-business-development-marketin",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "business-development-marketing-coordinator-m-w-d-karrieremac-business-development-marketin",
+      "id": "assistant-e-marketing-f-h-nb-stage-columbia-sonymusicenterta-assistante-marketing-f-h-nb-s",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 144,
+  "prev_jobicy_status_checked": 160,
   "counts": {
-    "publishable": 177,
-    "prev": 174,
-    "fresh": 174,
+    "publishable": 184,
+    "prev": 177,
+    "fresh": 181,
     "carried": 0,
-    "archived": 18,
-    "excluded": 4
+    "archived": 13,
+    "excluded": 3
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 156,
-      "fresh_success": 18
+      "eligible": 146,
+      "fresh_success": 16
     }
   },
   "publication_gate": {
@@ -129,8 +105,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 397,
-      "arbeitnow": 881
+      "jobicy": 398,
+      "arbeitnow": 737
     }
   },
   "build_sha256_16": null,
@@ -139,7 +115,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 29,
+    "eligible": 37,
     "promoted": 3,
     "folded": 3,
     "dropped": 0,
