@@ -1,32 +1,60 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-08T03:12:08.427668+00:00",
+  "run_at": "2026-12-09T03:30:17.296146+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 194,
-    "bounded_content_check": 12
+    "jobicy_status_endpoint": 196,
+    "bounded_content_check": 11
   },
   "carried": [],
   "archived": [
     {
-      "id": "senior-social-media-manager-f-m-x-auto1group-senior-social-media-manager-hq-berlin-bergman",
+      "id": "werkstudent-m-w-d-rpa-automatisierung-im-marketing-teilzeit--werkstudent-rpa-automatisieru",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-performance-marketing-manager-f-m-x-auto1group-senior-performance-marketing-manager",
+      "id": "werkstudent-in-social-media-account-management-m-w-d-storyma-werkstudentin-social-media-ac",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-growth-manager-france-to-morocco-lemfi-senior-growth-manager-france-to-morocco-1776",
+      "id": "werkstudent-content-creation-m-w-d-yz-media-werkstudent-content-creation-frankfurt-am-main",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-field-marketing-manager-north-twilio-157169",
-      "reason": "jobicy status endpoint: closed"
+      "id": "social-media-intern-f-m-d-voluntary-internship-up-to-3-month-social-media-intern-voluntary",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-field-marketing-manager-dach-twilio-157166",
-      "reason": "jobicy status endpoint: closed"
+      "id": "senior-social-media-consultant-m-w-d-storymachine-gmbh-senior-social-media-consultant-berl",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "praktikant-in-brand-product-marketing-m-w-d-amperecloud-gmbh-praktikantin-brand-product-ma",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-working-student-f-m-d-apaleo-marketing-working-student-munich-9591",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-m-w-d-mendato-gmbh-marketing-manager-berlin-273339",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-lead-digital-growth-brand-m-w-d-vollzeit-hybrides--marketing-lead-digital-growth",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "growth-marketing-lead-m-w-d-mitte-boutique-padel-growth-marketing-lead-berlin-415198",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "content-creator-video-reel-bild-m-w-d-f-r-food-lifestyle-fas-content-creator-video-reel-bi",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "content-creator-m-w-d-mini-job-werkstudent-gusti-leder-gmbh-content-creator-mini-job-werks",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
       "id": "social-media-specialist-digisay-b31b6c16",
@@ -39,35 +67,34 @@
     {
       "id": "digital-marketing-specialist-supercommerce-b099237b",
       "reason": "absent from fresh fetch and verification stale"
-    }
-  ],
-  "excluded": [
-    {
-      "id": "product-marketing-director-testlio-159259",
-      "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "werkstudent-marketing-eventmanagement-m-w-d-ab-sofort-placet-werkstudent-marketing-eventma",
-      "reason": "relevance_duties_unconfirmed"
+      "id": "marketing-data-insights-lead-anteriad-163920",
+      "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "growth-lead-berlin-almedia-growth-lead-berlin-7243",
-      "reason": "relevance_duties_unconfirmed"
+      "id": "senior-manager-product-marketing-remote-within-the-united-st-163559",
+      "reason": "jobicy status endpoint: closed"
+    },
+    {
+      "id": "b2b-paid-media-senior-manager-wellhub-163606",
+      "reason": "jobicy status endpoint: closed"
     }
   ],
+  "excluded": [],
   "errors": [],
-  "prev_jobicy_status_checked": 171,
+  "prev_jobicy_status_checked": 186,
   "counts": {
-    "publishable": 209,
-    "prev": 184,
-    "fresh": 206,
+    "publishable": 210,
+    "prev": 209,
+    "fresh": 207,
     "carried": 0,
-    "archived": 8,
-    "excluded": 3
+    "archived": 18,
+    "excluded": 0
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 176,
+      "eligible": 166,
       "fresh_success": 26
     }
   },
@@ -85,8 +112,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 398,
-      "arbeitnow": 830
+      "jobicy": 392,
+      "arbeitnow": 835
     }
   },
   "build_sha256_16": null,
@@ -95,7 +122,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 41,
+    "eligible": 40,
     "promoted": 3,
     "folded": 3,
     "dropped": 0,
