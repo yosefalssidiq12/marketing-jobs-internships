@@ -1,60 +1,96 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-09T03:30:17.296146+00:00",
+  "run_at": "2026-12-10T16:52:14.356465+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 196,
-    "bounded_content_check": 11
+    "jobicy_status_endpoint": 211,
+    "bounded_content_check": 13
   },
   "carried": [],
   "archived": [
     {
-      "id": "werkstudent-m-w-d-rpa-automatisierung-im-marketing-teilzeit--werkstudent-rpa-automatisieru",
+      "id": "senior-manager-retail-trade-marketing-emea-m-w-d-arc-teryx-senior-manager-retail-trade-mar",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "werkstudent-in-social-media-account-management-m-w-d-storyma-werkstudentin-social-media-ac",
+      "id": "senior-manager-paid-social-mensch-wppmedia-senior-manager-paid-social-mensch-dusseldorf-fr",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "werkstudent-content-creation-m-w-d-yz-media-werkstudent-content-creation-frankfurt-am-main",
+      "id": "senior-performance-marketing-manager-paid-social-airup-remote-senior-performance-marketing",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "social-media-intern-f-m-d-voluntary-internship-up-to-3-month-social-media-intern-voluntary",
+      "id": "senior-performance-growth-manager-1-year-fixed-term-getyourg-senior-performance-growth-man",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-social-media-consultant-m-w-d-storymachine-gmbh-senior-social-media-consultant-berl",
+      "id": "senior-aeo-seo-content-manager-italian-noicompriamoauto-it-f-senior-aeo-seo-content-manage",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "praktikant-in-brand-product-marketing-m-w-d-amperecloud-gmbh-praktikantin-brand-product-ma",
+      "id": "senior-aeo-seo-content-manager-german-wirkaufendeinauto-de-f-senior-aeo-seo-content-manage",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "marketing-working-student-f-m-d-apaleo-marketing-working-student-munich-9591",
+      "id": "senior-aeo-seo-content-manager-french-vendezvotrevoiture-fr--senior-aeo-seo-content-manage",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "marketing-manager-m-w-d-mendato-gmbh-marketing-manager-berlin-273339",
+      "id": "praktikum-marketing-social-media-eventmanagement-m-w-d-kolle-praktikum-marketing-social-me",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "marketing-lead-digital-growth-brand-m-w-d-vollzeit-hybrides--marketing-lead-digital-growth",
+      "id": "praktikant-brand-management-m-w-d-flix-praktikant-brand-management-berlin-446159",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "growth-marketing-lead-m-w-d-mitte-boutique-padel-growth-marketing-lead-berlin-415198",
+      "id": "marketing-branding-intern-f-m-d-quantumdiamonds-marketing-branding-intern-munich-350968",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "content-creator-video-reel-bild-m-w-d-f-r-food-lifestyle-fas-content-creator-video-reel-bi",
+      "id": "expansions-growth-manager-m-w-d-hiddentable-app-expansions-growth-manager-berlin-185763",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "content-creator-m-w-d-mini-job-werkstudent-gusti-leder-gmbh-content-creator-mini-job-werks",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "marketing-crm-ops-technical-specialist-zip-co-limited-167829",
+      "reason": "jobicy status endpoint: closed"
+    },
+    {
+      "id": "field-marketing-coordinator-netbox-labs-154537",
+      "reason": "jobicy status endpoint: closed"
+    },
+    {
+      "id": "product-marketing-manager-graphaware-solutions-neo4j-167579",
+      "reason": "jobicy status endpoint: closed"
+    },
+    {
+      "id": "growth-marketing-manager-paid-social-u-s-jobscan-166936",
+      "reason": "jobicy status endpoint: closed"
+    },
+    {
+      "id": "growth-marketing-manager-paid-social-canada-jobscan-166931",
+      "reason": "jobicy status endpoint: closed"
+    },
+    {
+      "id": "brand-performance-marketer-chargepoint-167426",
+      "reason": "jobicy status endpoint: closed"
+    },
+    {
+      "id": "alliance-marketing-manager-chargepoint-167419",
+      "reason": "jobicy status endpoint: closed"
+    },
+    {
+      "id": "public-relations-communications-manager-nerdwallet-166322",
+      "reason": "jobicy status endpoint: closed"
+    },
+    {
+      "id": "senior-core-product-marketing-manager-articulate-158227",
+      "reason": "jobicy status endpoint: closed"
+    },
+    {
+      "id": "associate-director-paid-social-wpromote-151672",
+      "reason": "jobicy status endpoint: closed"
     },
     {
       "id": "social-media-specialist-digisay-b31b6c16",
@@ -69,33 +105,34 @@
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "marketing-data-insights-lead-anteriad-163920",
-      "reason": "jobicy status endpoint: closed"
-    },
-    {
-      "id": "senior-manager-product-marketing-remote-within-the-united-st-163559",
-      "reason": "jobicy status endpoint: closed"
-    },
-    {
-      "id": "b2b-paid-media-senior-manager-wellhub-163606",
+      "id": "sales-marketing-operations-specialist-mexico-brafton-156205",
       "reason": "jobicy status endpoint: closed"
     }
   ],
-  "excluded": [],
+  "excluded": [
+    {
+      "id": "partner-growth-manager-latam-acceleration-partners-168182",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "werkstudent-influencer-marketing-m-w-d-rosental-organics-gmb-werkstudent-influencer-market",
+      "reason": "relevance_duties_unconfirmed"
+    }
+  ],
   "errors": [],
-  "prev_jobicy_status_checked": 186,
+  "prev_jobicy_status_checked": 191,
   "counts": {
-    "publishable": 210,
-    "prev": 209,
-    "fresh": 207,
+    "publishable": 227,
+    "prev": 210,
+    "fresh": 224,
     "carried": 0,
-    "archived": 18,
-    "excluded": 0
+    "archived": 25,
+    "excluded": 2
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 166,
-      "fresh_success": 26
+      "eligible": 175,
+      "fresh_success": 24
     }
   },
   "publication_gate": {
@@ -112,8 +149,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 392,
-      "arbeitnow": 835
+      "jobicy": 399,
+      "arbeitnow": 878
     }
   },
   "build_sha256_16": null,
@@ -122,7 +159,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 40,
+    "eligible": 46,
     "promoted": 3,
     "folded": 3,
     "dropped": 0,
