@@ -1,95 +1,71 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-10T16:52:14.356465+00:00",
+  "run_at": "2026-12-11T18:11:46.004426+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 211,
-    "bounded_content_check": 13
+    "jobicy_status_endpoint": 223,
+    "bounded_content_check": 11
   },
   "carried": [],
   "archived": [
     {
-      "id": "senior-manager-retail-trade-marketing-emea-m-w-d-arc-teryx-senior-manager-retail-trade-mar",
+      "id": "head-of-aeo-seo-f-m-x-auto1group-head-of-aeo-seo-423176",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "social-media-manager-m-w-d-instagram-tiktok-food-content-hen-social-media-manager-instagra",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-manager-paid-social-mensch-wppmedia-senior-manager-paid-social-mensch-dusseldorf-fr",
+      "id": "seo-analyst-m-w-d-e-commerce-vansprint-gmbh-seo-analyst-e-commerce-darmstadt-11444",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-performance-marketing-manager-paid-social-airup-remote-senior-performance-marketing",
+      "id": "senior-seo-manager-schwerpunkt-geo-ki-tooling-m-w-d-sumax-senior-seo-manager-schwerpunkt-g",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-performance-growth-manager-1-year-fixed-term-getyourg-senior-performance-growth-man",
+      "id": "senior-marketing-manager-brand-content-strategy-m-w-d-nachfo-senior-marketing-manager-bran",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-aeo-seo-content-manager-italian-noicompriamoauto-it-f-senior-aeo-seo-content-manage",
+      "id": "offpage-seo-geo-consultant-all-levels-all-genders-welcome-cl-offpage-seo-geo-consultant-al",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-aeo-seo-content-manager-german-wirkaufendeinauto-de-f-senior-aeo-seo-content-manage",
+      "id": "marketing-manager-fertility-engagedmd-remote-marketing-manager-fertility-27265",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-aeo-seo-content-manager-french-vendezvotrevoiture-fr--senior-aeo-seo-content-manage",
+      "id": "head-of-marketing-d2c-ecommerce-m-w-d-hensslers-schnelle-num-head-of-marketing-d2c-ecommer",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "praktikum-marketing-social-media-eventmanagement-m-w-d-kolle-praktikum-marketing-social-me",
+      "id": "events-field-marketing-manager-rematiq-gmbh-events-field-marketing-manager-berlin-233475",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "praktikant-brand-management-m-w-d-flix-praktikant-brand-management-berlin-446159",
+      "id": "designer-brand-marketing-rematiq-gmbh-designer-brand-marketing-berlin-340858",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "marketing-branding-intern-f-m-d-quantumdiamonds-marketing-branding-intern-munich-350968",
+      "id": "content-marketing-manager-rematiq-gmbh-content-marketing-manager-berlin-266223",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "expansions-growth-manager-m-w-d-hiddentable-app-expansions-growth-manager-berlin-185763",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "marketing-crm-ops-technical-specialist-zip-co-limited-167829",
+      "id": "business-development-lead-media-buyers-m-f-d-kayzen-160671",
       "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "field-marketing-coordinator-netbox-labs-154537",
-      "reason": "jobicy status endpoint: closed"
+      "id": "brand-content-associate-m-w-d-vogel-brand-content-associate-munchen-61645",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "product-marketing-manager-graphaware-solutions-neo4j-167579",
-      "reason": "jobicy status endpoint: closed"
+      "id": "b2b-performance-marketing-manager-m-f-d-statista-b2b-performance-marketing-manager-hamburg",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "growth-marketing-manager-paid-social-u-s-jobscan-166936",
-      "reason": "jobicy status endpoint: closed"
-    },
-    {
-      "id": "growth-marketing-manager-paid-social-canada-jobscan-166931",
-      "reason": "jobicy status endpoint: closed"
-    },
-    {
-      "id": "brand-performance-marketer-chargepoint-167426",
-      "reason": "jobicy status endpoint: closed"
-    },
-    {
-      "id": "alliance-marketing-manager-chargepoint-167419",
-      "reason": "jobicy status endpoint: closed"
-    },
-    {
-      "id": "public-relations-communications-manager-nerdwallet-166322",
-      "reason": "jobicy status endpoint: closed"
-    },
-    {
-      "id": "senior-core-product-marketing-manager-articulate-158227",
-      "reason": "jobicy status endpoint: closed"
-    },
-    {
-      "id": "associate-director-paid-social-wpromote-151672",
+      "id": "sr-product-marketing-manager-enterprise-ashby-159412",
       "reason": "jobicy status endpoint: closed"
     },
     {
@@ -105,7 +81,7 @@
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "sales-marketing-operations-specialist-mexico-brafton-156205",
+      "id": "customer-marketing-manager-emea-horizon3-ai-164295",
       "reason": "jobicy status endpoint: closed"
     }
   ],
@@ -115,24 +91,36 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "werkstudent-influencer-marketing-m-w-d-rosental-organics-gmb-werkstudent-influencer-market",
+      "id": "pflichtpraktikum-online-marketing-manager-m-w-d-efly-marketp-pflichtpraktikum-online-marke",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "werkstudent-in-im-team-marketing-events-greenventory-gmbh-werkstudentin-im-team-marketing-",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "founders-associate-m-w-d-fokus-marketing-enter-by-baupal-gmb-founders-associate-fokus-mark",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "projektmanager-in-m-w-d-event-marketing-mit-institut-gmbh-projektmanagerin-event-marketing",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 191,
+  "prev_jobicy_status_checked": 200,
   "counts": {
-    "publishable": 227,
-    "prev": 210,
-    "fresh": 224,
+    "publishable": 237,
+    "prev": 227,
+    "fresh": 234,
     "carried": 0,
-    "archived": 25,
-    "excluded": 2
+    "archived": 19,
+    "excluded": 5
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 175,
-      "fresh_success": 24
+      "eligible": 160,
+      "fresh_success": 23
     }
   },
   "publication_gate": {
@@ -149,8 +137,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 399,
-      "arbeitnow": 878
+      "jobicy": 400,
+      "arbeitnow": 891
     }
   },
   "build_sha256_16": null,
@@ -159,7 +147,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 46,
+    "eligible": 44,
     "promoted": 3,
     "folded": 3,
     "dropped": 0,
