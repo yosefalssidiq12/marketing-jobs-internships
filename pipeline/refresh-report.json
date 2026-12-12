@@ -1,71 +1,75 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-11T18:11:46.004426+00:00",
+  "run_at": "2026-12-12T16:54:51.729077+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 223,
-    "bounded_content_check": 11
+    "jobicy_status_endpoint": 231,
+    "bounded_content_check": 9
   },
   "carried": [],
   "archived": [
     {
-      "id": "head-of-aeo-seo-f-m-x-auto1group-head-of-aeo-seo-423176",
+      "id": "digital-marketing-specialist-80-100-neustadt-agentur-ag-digital-marketing-specialist-80-10",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "social-media-manager-m-w-d-instagram-tiktok-food-content-hen-social-media-manager-instagra",
+      "id": "social-media-managerin-100-sch-nheitsklinik-lucerne-clinic-social-media-managerin-100-scho",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "english-to-german-switzerland-review-lead-for-ui-marketing-p-english-to-german-switzerland",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "senior-social-media-expert-w-m-d-moyn-media-gmbh-senior-social-media-expert-cologne-294977",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "ceo-f-r-ein-start-up-m-w-d-webmarketing-background-angeheuer-ceo-fur-ein-start-up-webmarke",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "principal-technical-content-writer-schubergphilis-principal-technical-content-writer-schip",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "principal-business-content-writer-schubergphilis-principal-business-content-writer-schipho",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "werkstudent-marketing-w-m-d-enomyc-gmbh-werkstudent-marketing-meppen-24963",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "seo-analyst-m-w-d-e-commerce-vansprint-gmbh-seo-analyst-e-commerce-darmstadt-11444",
+      "id": "junior-performance-marketing-manager-m-w-d-whow-games-gmbh-junior-performance-marketing-ma",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-seo-manager-schwerpunkt-geo-ki-tooling-m-w-d-sumax-senior-seo-manager-schwerpunkt-g",
+      "id": "field-marketing-manager-alan-field-marketing-manager-anywhere-in-france-441102",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-marketing-manager-brand-content-strategy-m-w-d-nachfo-senior-marketing-manager-bran",
+      "id": "affiliate-influencer-marketing-manager-in-hey-holy-gmbh-affiliate-influencer-marketing-man",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "offpage-seo-geo-consultant-all-levels-all-genders-welcome-cl-offpage-seo-geo-consultant-al",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "marketing-manager-fertility-engagedmd-remote-marketing-manager-fertility-27265",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "head-of-marketing-d2c-ecommerce-m-w-d-hensslers-schnelle-num-head-of-marketing-d2c-ecommer",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "events-field-marketing-manager-rematiq-gmbh-events-field-marketing-manager-berlin-233475",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "designer-brand-marketing-rematiq-gmbh-designer-brand-marketing-berlin-340858",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "content-marketing-manager-rematiq-gmbh-content-marketing-manager-berlin-266223",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "business-development-lead-media-buyers-m-f-d-kayzen-160671",
+      "id": "senior-field-marketing-manager-events-harness-168042",
       "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "brand-content-associate-m-w-d-vogel-brand-content-associate-munchen-61645",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "marketing-demand-generation-manager-brazil-loadsmart-166696",
+      "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "b2b-performance-marketing-manager-m-f-d-statista-b2b-performance-marketing-manager-hamburg",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "director-business-development-and-demand-generation-scholars-165405",
+      "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "sr-product-marketing-manager-enterprise-ashby-159412",
+      "id": "senior-manager-paid-social-b2b-wpromote-149689",
+      "reason": "jobicy status endpoint: closed"
+    },
+    {
+      "id": "director-of-brand-strategy-who-gives-a-crap-164609",
       "reason": "jobicy status endpoint: closed"
     },
     {
@@ -79,48 +83,36 @@
     {
       "id": "digital-marketing-specialist-supercommerce-b099237b",
       "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "customer-marketing-manager-emea-horizon3-ai-164295",
-      "reason": "jobicy status endpoint: closed"
     }
   ],
   "excluded": [
+    {
+      "id": "senior-manager-events-field-marketing-deepgram-161418",
+      "reason": "relevance_duties_unconfirmed"
+    },
     {
       "id": "partner-growth-manager-latam-acceleration-partners-168182",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "pflichtpraktikum-online-marketing-manager-m-w-d-efly-marketp-pflichtpraktikum-online-marke",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "werkstudent-in-im-team-marketing-events-greenventory-gmbh-werkstudentin-im-team-marketing-",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "founders-associate-m-w-d-fokus-marketing-enter-by-baupal-gmb-founders-associate-fokus-mark",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "projektmanager-in-m-w-d-event-marketing-mit-institut-gmbh-projektmanagerin-event-marketing",
+      "id": "marketing-gtm-data-analyst-deepgram-161415",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 200,
+  "prev_jobicy_status_checked": 204,
   "counts": {
-    "publishable": 237,
-    "prev": 227,
-    "fresh": 234,
+    "publishable": 243,
+    "prev": 237,
+    "fresh": 240,
     "carried": 0,
     "archived": 19,
-    "excluded": 5
+    "excluded": 3
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 160,
-      "fresh_success": 23
+      "eligible": 137,
+      "fresh_success": 26
     }
   },
   "publication_gate": {
@@ -137,8 +129,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 400,
-      "arbeitnow": 891
+      "jobicy": 403,
+      "arbeitnow": 867
     }
   },
   "build_sha256_16": null,
