@@ -1,80 +1,76 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-12T16:54:51.729077+00:00",
+  "run_at": "2026-12-13T15:59:13.457553+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 231,
-    "bounded_content_check": 9
+    "jobicy_status_endpoint": 237,
+    "bounded_content_check": 7
   },
   "carried": [],
   "archived": [
     {
-      "id": "digital-marketing-specialist-80-100-neustadt-agentur-ag-digital-marketing-specialist-80-10",
+      "id": "praktikant-in-brand-product-marketing-m-w-d-amperecloud-gmbh-praktikantin-brand-product-ma",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "social-media-managerin-100-sch-nheitsklinik-lucerne-clinic-social-media-managerin-100-scho",
+      "id": "senior-brand-marketing-manager-f-m-x-spanish-speaking-auto1g-senior-brand-marketing-manage",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "english-to-german-switzerland-review-lead-for-ui-marketing-p-english-to-german-switzerland",
+      "id": "senior-brand-marketing-manager-f-m-x-italian-speaking-auto1g-senior-brand-marketing-manage",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "senior-social-media-expert-w-m-d-moyn-media-gmbh-senior-social-media-expert-cologne-294977",
+      "id": "senior-brand-marketing-manager-f-m-x-german-speaking-auto1gr-senior-brand-marketing-manage",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "ceo-f-r-ein-start-up-m-w-d-webmarketing-background-angeheuer-ceo-fur-ein-start-up-webmarke",
+      "id": "senior-brand-marketing-manager-f-m-x-french-speaking-auto1gr-senior-brand-marketing-manage",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "principal-technical-content-writer-schubergphilis-principal-technical-content-writer-schip",
+      "id": "head-of-marketing-m-w-d-erecht24-gmbh-co-kg-head-of-marketing-berlin-136704",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "principal-business-content-writer-schubergphilis-principal-business-content-writer-schipho",
+      "id": "senior-seo-manager-seo-projekt-manager-m-w-d-findling-gmbh-senior-seo-manager-seo-projekt-",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "werkstudent-marketing-w-m-d-enomyc-gmbh-werkstudent-marketing-meppen-24963",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "online-marketing-manager-m-w-d-allride-gmbh-online-marketing-manager-berlin-143810",
+      "reason": "carried verification older than 0d"
     },
     {
-      "id": "junior-performance-marketing-manager-m-w-d-whow-games-gmbh-junior-performance-marketing-ma",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "senior-app-marketing-manager-m-f-d-autoscout24-senior-app-marketing-manager-101446",
+      "reason": "carried verification older than 0d"
     },
     {
-      "id": "field-marketing-manager-alan-field-marketing-manager-anywhere-in-france-441102",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "affiliate-influencer-marketing-manager-in-hey-holy-gmbh-affiliate-influencer-marketing-man",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "senior-field-marketing-manager-events-harness-168042",
+      "id": "director-global-field-channel-marketing-keyfactor-inc-152618",
       "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "marketing-demand-generation-manager-brazil-loadsmart-166696",
+      "id": "partnership-engagement-and-communications-manager-codepath-158884",
       "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "director-business-development-and-demand-generation-scholars-165405",
+      "id": "senior-social-media-content-manager-fieldguide-158683",
       "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "senior-manager-paid-social-b2b-wpromote-149689",
+      "id": "senior-demand-generation-manager-fieldguide-158686",
       "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "director-of-brand-strategy-who-gives-a-crap-164609",
+      "id": "director-payer-marketing-headway-co-158279",
       "reason": "jobicy status endpoint: closed"
     },
     {
       "id": "social-media-specialist-digisay-b31b6c16",
       "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-field-marketing-manager-ping-identity-156983",
+      "reason": "jobicy status endpoint: closed"
     },
     {
       "id": "media-production-social-media-specialist-digisay-451f408a",
@@ -87,10 +83,6 @@
   ],
   "excluded": [
     {
-      "id": "senior-manager-events-field-marketing-deepgram-161418",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
       "id": "partner-growth-manager-latam-acceleration-partners-168182",
       "reason": "relevance_duties_unconfirmed"
     },
@@ -100,19 +92,19 @@
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 204,
+  "prev_jobicy_status_checked": 214,
   "counts": {
-    "publishable": 243,
-    "prev": 237,
-    "fresh": 240,
+    "publishable": 247,
+    "prev": 243,
+    "fresh": 244,
     "carried": 0,
-    "archived": 19,
-    "excluded": 3
+    "archived": 18,
+    "excluded": 2
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 137,
-      "fresh_success": 26
+      "eligible": 164,
+      "fresh_success": 21
     }
   },
   "publication_gate": {
@@ -129,8 +121,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 403,
-      "arbeitnow": 867
+      "jobicy": 399,
+      "arbeitnow": 862
     }
   },
   "build_sha256_16": null,
@@ -139,7 +131,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 44,
+    "eligible": 39,
     "promoted": 3,
     "folded": 3,
     "dropped": 0,
