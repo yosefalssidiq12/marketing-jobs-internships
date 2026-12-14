@@ -153,6 +153,11 @@ jobs:
           PY
           fi
 
+      - name: ATS Egypt discovery (public job-board APIs, no scraping)
+        continue-on-error: true
+        run: |
+          python3 pipeline/ats_collect.py pipeline/ats-boards.json /tmp/ats-seed.json \
+            --merge-into pipeline/egypt-seed.json --niches marketing || echo "::warning::ATS collector failed; continuing without it"
       - name: Egypt fold (append browser-collected Egypt cards; honest report section)
         id: efold
         run: |
