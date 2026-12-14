@@ -1,12 +1,16 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-14T17:24:37.512422+00:00",
+  "run_at": "2026-12-14T19:03:58.739045+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 33,
-    "bounded_content_check": 13
+    "bounded_content_check": 10
   },
   "carried": [
+    "growth-manager-new-apps-voodoo-growth-manager-new-apps-paris-353416",
+    "growth-associate-performance-marketing-end-of-study-internsh-growth-associate-performance-",
+    "growth-manager-voodoo-growth-manager-paris-139134",
+    "junior-social-media-manager-w-m-d-achtberlin-junior-social-media-manager-berlin-78384",
     "media-buyer-performance-marketing-manager-m-w-d-start-to-fin-media-buyer-performance-marke",
     "senior-performance-marketing-manager-b2b-m-w-d-getspecialfas-senior-performance-marketing-",
     "bayt-75629886",
@@ -474,10 +478,7 @@
     "marketing-manager-pay-breadfast-7222f63c",
     "marketing-director-the-global-search-company-076362ec",
     "english-content-editor-the-hr-game-3125e406",
-    "content-creator-dowsa-a4429824",
-    "community-manager-social-media-tawzef-for-recruitment-amp-hr-72a45a5f",
-    "-4c736ad5",
-    "senior-seo-specialist-local-seo-ai-search-mediboost-68949ffc"
+    "content-creator-dowsa-a4429824"
   ],
   "archived": [],
   "excluded": [
@@ -503,14 +504,14 @@
   "counts": {
     "publishable": 500,
     "prev": 500,
-    "fresh": 46,
-    "carried": 471,
+    "fresh": 43,
+    "carried": 472,
     "archived": 0,
     "excluded": 4
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 149,
+      "eligible": 156,
       "fresh_success": 22
     }
   },
@@ -529,7 +530,7 @@
     },
     "source_counts": {
       "jobicy": 413,
-      "arbeitnow": 836
+      "arbeitnow": 868
     }
   },
   "build_sha256_16": null,
@@ -548,19 +549,20 @@
   "egypt": {
     "status": "ok",
     "reason": null,
-    "seed_rows": 424,
-    "folded": 80,
-    "skipped_duplicate": 328,
+    "seed_rows": 427,
+    "folded": 84,
+    "skipped_duplicate": 326,
     "skipped_invalid": 0,
     "site": "marketing",
     "source_counts": {
-      "Forasna": 48,
+      "Forasna": 49,
       "Wuzzuf": 2,
-      "LinkedIn": 30
+      "LinkedIn": 32,
+      "Lever": 1
     },
     "removed_duplicate_urls": 0,
     "pruned_irrelevant": 0,
-    "skipped_irrelevant": 16,
-    "capped_global": 97
+    "skipped_irrelevant": 17,
+    "capped_global": 99
   }
 }
