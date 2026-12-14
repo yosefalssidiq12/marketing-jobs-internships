@@ -100,14 +100,33 @@ def main():
 
     payload = json.loads(open(a.data, encoding="utf-8").read())
     report = json.loads(open(a.report, encoding="utf-8").read())
+
+    # Payload-wide guard: the same URL is never published twice, whatever
+    # source or run produced it. First occurrence wins; later ones are dropped.
+    seen_urls, deduped = set(), []
+    for j in payload["jobs"]:
+        u = (j.get("url") or "").strip()
+        if u and u in seen_urls:
+            continue
+        if u:
+            seen_urls.add(u)
+        deduped.append(j)
+    removed_urls = len(payload["jobs"]) - len(deduped)
+    if removed_urls:
+        payload["jobs"] = deduped
     sec = {"status": "skipped", "reason": None, "seed_rows": 0,
            "folded": 0, "skipped_duplicate": 0, "skipped_invalid": 0,
            "site": a.site, "source_counts": {}}
+    sec["removed_duplicate_urls"] = removed_urls
 
     if not os.path.exists(a.seed):
+        if removed_urls:
+            payload["jobs"].sort(key=sort_key, reverse=True)
+            atomic_dump(payload, a.data)
+            report.setdefault("counts", {})["publishable"] = len(payload["jobs"])
         report["egypt"] = sec
         atomic_dump(report, a.report)
-        print("egypt_fold: no seed at %s; skipped" % a.seed)
+        print("egypt_fold: no seed at %s; skipped (removed %d duplicate urls)" % (a.seed, removed_urls))
         return 0
 
     seed = json.loads(open(a.seed, encoding="utf-8").read())
@@ -138,9 +157,14 @@ def main():
 
     if not cards:
         sec["status"] = "zero"
+        if removed_urls:
+            payload["jobs"].sort(key=sort_key, reverse=True)
+            atomic_dump(payload, a.data)
+            report.setdefault("counts", {})["publishable"] = len(payload["jobs"])
         report["egypt"] = sec
         atomic_dump(report, a.report)
-        print("egypt_fold: no new Egypt cards (seed %d)" % len(rows))
+        print("egypt_fold: no new Egypt cards (seed %d, removed %d duplicate urls)"
+              % (len(rows), removed_urls))
         return 0
 
     payload["jobs"].extend(cards)
