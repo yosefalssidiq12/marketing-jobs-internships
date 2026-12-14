@@ -32,7 +32,7 @@ env:
 
 jobs:
   data-publish:
-    if: github.event_name == 'schedule'
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
@@ -151,6 +151,22 @@ jobs:
           json.dump(r, open("pipeline/refresh-report.json", "w"), ensure_ascii=False, indent=2)
           print("restored base outputs; report marked jooble.status=failed:", sys.argv[1])
           PY
+          fi
+
+      - name: Egypt fold (append browser-collected Egypt cards; honest report section)
+        id: efold
+        run: |
+          DATA="pipeline/data-release/${SITE_SLUG}.json"
+          cp "$DATA" /tmp/efold-backup-data.json
+          cp pipeline/refresh-report.json /tmp/efold-backup-report.json
+          EC=0
+          python3 pipeline/egypt_fold.py --site "${SITE_SLUG}" \
+            --data "$DATA" --report pipeline/refresh-report.json \
+            --seed pipeline/egypt-seed.json --date "$(date -u +%F)" || EC=$?
+          if [ "$EC" -ne 0 ]; then
+            cp /tmp/efold-backup-data.json "$DATA"
+            cp /tmp/efold-backup-report.json pipeline/refresh-report.json
+            echo "::warning::egypt fold failed; base publication restored"
           fi
 
       - name: Verify publish-ready marker + payload
