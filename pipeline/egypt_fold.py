@@ -115,6 +115,7 @@ def main():
     sec["seed_rows"] = len(rows)
 
     by_ck = {j.get("canonical_key") for j in payload["jobs"]}
+    by_url = {(j.get("url") or "").strip() for j in payload["jobs"]}
     by_pair = {(norm(j.get("title")), norm(j.get("company"))) for j in payload["jobs"]}
     existing_ids = {j.get("id") for j in payload["jobs"]}
 
@@ -126,10 +127,12 @@ def main():
         except Exception:
             sec["skipped_invalid"] += 1
             continue
-        if c["canonical_key"] in by_ck or (norm(c["title"]), norm(c["company"])) in by_pair or c["id"] in existing_ids:
+        if (c["canonical_key"] in by_ck or c["url"] in by_url
+                or (norm(c["title"]), norm(c["company"])) in by_pair or c["id"] in existing_ids):
             sec["skipped_duplicate"] += 1
             continue
-        by_ck.add(c["canonical_key"]); by_pair.add((norm(c["title"]), norm(c["company"]))); existing_ids.add(c["id"])
+        by_ck.add(c["canonical_key"]); by_url.add(c["url"])
+        by_pair.add((norm(c["title"]), norm(c["company"]))); existing_ids.add(c["id"])
         cards.append(c)
         sec["source_counts"][c["source"]] = sec["source_counts"].get(c["source"], 0) + 1
 
