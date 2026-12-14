@@ -1,6 +1,6 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-14T19:09:39.433114+00:00",
+  "run_at": "2026-12-14T19:46:23.654521+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 33,
@@ -510,7 +510,7 @@
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 156,
+      "eligible": 147,
       "fresh_success": 22
     }
   },
@@ -529,7 +529,7 @@
     },
     "source_counts": {
       "jobicy": 413,
-      "arbeitnow": 868
+      "arbeitnow": 821
     }
   },
   "build_sha256_16": null,
@@ -548,20 +548,19 @@
   "egypt": {
     "status": "ok",
     "reason": null,
-    "seed_rows": 427,
-    "folded": 85,
-    "skipped_duplicate": 325,
+    "seed_rows": 424,
+    "folded": 84,
+    "skipped_duplicate": 324,
     "skipped_invalid": 0,
     "site": "marketing",
     "source_counts": {
       "Forasna": 49,
       "Wuzzuf": 2,
-      "LinkedIn": 33,
-      "Lever": 1
+      "LinkedIn": 33
     },
     "removed_duplicate_urls": 0,
     "pruned_irrelevant": 0,
-    "skipped_irrelevant": 17,
-    "capped_global": 99
+    "skipped_irrelevant": 16,
+    "capped_global": 98
   }
 }
