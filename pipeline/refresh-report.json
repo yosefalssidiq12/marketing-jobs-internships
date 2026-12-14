@@ -1,10 +1,10 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-14T14:41:17.029496+00:00",
+  "run_at": "2026-12-14T14:49:13.189545+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 247,
-    "bounded_content_check": 10
+    "jobicy_status_endpoint": 248,
+    "bounded_content_check": 11
   },
   "carried": [
     "social-media-supervisor-cleopatra-hospitals-group-f85293",
@@ -249,9 +249,9 @@
   "errors": [],
   "prev_jobicy_status_checked": 219,
   "counts": {
-    "publishable": 476,
+    "publishable": 626,
     "prev": 476,
-    "fresh": 257,
+    "fresh": 259,
     "carried": 219,
     "archived": 0,
     "excluded": 4
@@ -277,7 +277,7 @@
     },
     "source_counts": {
       "jobicy": 409,
-      "arbeitnow": 854
+      "arbeitnow": 868
     }
   },
   "build_sha256_16": null,
@@ -294,13 +294,16 @@
     "reverified": 3
   },
   "egypt": {
-    "status": "zero",
+    "status": "ok",
     "reason": null,
-    "seed_rows": 213,
-    "folded": 0,
-    "skipped_duplicate": 213,
+    "seed_rows": 369,
+    "folded": 153,
+    "skipped_duplicate": 216,
     "skipped_invalid": 0,
     "site": "marketing",
-    "source_counts": {}
+    "source_counts": {
+      "Wuzzuf": 153
+    },
+    "removed_duplicate_urls": 5
   }
 }
