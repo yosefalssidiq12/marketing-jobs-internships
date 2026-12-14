@@ -1,6 +1,6 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-14T19:03:58.739045+00:00",
+  "run_at": "2026-12-14T19:09:39.433114+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 33,
@@ -477,8 +477,7 @@
     "marketing-manager-powerfast-df8cf30a",
     "marketing-manager-pay-breadfast-7222f63c",
     "marketing-director-the-global-search-company-076362ec",
-    "english-content-editor-the-hr-game-3125e406",
-    "content-creator-dowsa-a4429824"
+    "english-content-editor-the-hr-game-3125e406"
   ],
   "archived": [],
   "excluded": [
@@ -505,7 +504,7 @@
     "publishable": 500,
     "prev": 500,
     "fresh": 43,
-    "carried": 472,
+    "carried": 471,
     "archived": 0,
     "excluded": 4
   },
@@ -550,14 +549,14 @@
     "status": "ok",
     "reason": null,
     "seed_rows": 427,
-    "folded": 84,
-    "skipped_duplicate": 326,
+    "folded": 85,
+    "skipped_duplicate": 325,
     "skipped_invalid": 0,
     "site": "marketing",
     "source_counts": {
       "Forasna": 49,
       "Wuzzuf": 2,
-      "LinkedIn": 32,
+      "LinkedIn": 33,
       "Lever": 1
     },
     "removed_duplicate_urls": 0,
