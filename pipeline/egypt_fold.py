@@ -246,6 +246,9 @@ def main():
 
     payload = json.loads(open(a.data, encoding="utf-8").read())
     report = json.loads(open(a.report, encoding="utf-8").read())
+    # Normalise job types up front so every path through this script publishes
+    # only the five allowed values, even when no new cards fold in today.
+    _early_types = normalize_job_types(payload)
 
     # Payload-wide guard: the same URL is never published twice, whatever
     # source or run produced it. First occurrence wins; later ones are dropped.
@@ -347,6 +350,8 @@ def main():
 
     if not cards:
         sec["status"] = "zero"
+        sec["internships_added"] = ensure_internship_floor(payload, rows, a.site, a.date)
+        sec["type_counts"] = normalize_job_types(payload)
         capped = apply_egypt_cap(payload)
         sec["capped_global"] = capped
         if removed_urls or pruned or capped:
