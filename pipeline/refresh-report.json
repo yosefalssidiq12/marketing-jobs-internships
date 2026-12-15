@@ -1,6 +1,6 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-15T07:56:43.523484+00:00",
+  "run_at": "2026-12-15T08:12:02.822510+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 30,
@@ -568,28 +568,32 @@
   "egypt": {
     "status": "ok",
     "reason": null,
-    "seed_rows": 548,
-    "folded": 39,
-    "skipped_duplicate": 485,
+    "seed_rows": 655,
+    "folded": 154,
+    "skipped_duplicate": 500,
     "skipped_invalid": 0,
     "site": "marketing",
     "source_counts": {
+      "Wuzzuf": 19,
+      "Bayt": 100,
+      "Arbeitnow": 16,
+      "LinkedIn": 1,
+      "Jobicy": 3,
       "Forasna": 3,
-      "Workable": 32,
-      "Bayt": 4
+      "Workable": 12
     },
     "removed_duplicate_urls": 0,
     "pruned_irrelevant": 0,
-    "skipped_irrelevant": 24,
+    "skipped_irrelevant": 1,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 151,
-      "Part-time": 2,
-      "Contract": 10,
-      "Internship": 5,
-      "Not stated": 390
+      "Full-time": 145,
+      "Part-time": 5,
+      "Contract": 13,
+      "Internship": 26,
+      "Not stated": 484
     },
     "capped_global": 0,
-    "capped_total": 58
+    "capped_total": 173
   }
 }
