@@ -294,6 +294,26 @@ def main():
         return 0
 
     seed = json.loads(open(a.seed, encoding="utf-8").read())
+    # Seed shards: the GitHub web editor cannot take one very large file, so a
+    # seed may be split into pipeline/egypt-seed-part*.json beside the main one.
+    try:
+        import glob as _glob
+        _base = os.path.dirname(a.seed) or "."
+        _seen = {(r.get("url") or "").strip() for r in seed.get("rows", [])}
+        for _extra in sorted(_glob.glob(os.path.join(_base, "egypt-seed-part*.json"))):
+            try:
+                _shard = json.loads(open(_extra, encoding="utf-8").read())
+            except Exception:
+                continue
+            for _r in _shard.get("rows", []):
+                _u = (_r.get("url") or "").strip()
+                if _u and _u in _seen:
+                    continue
+                if _u:
+                    _seen.add(_u)
+                seed.setdefault("rows", []).append(_r)
+    except Exception:
+        pass
     aliases = {"bapm": {"bapm", "ba-pm", "ba_pm"},
                "ai": {"ai", "ai-automation", "ai_automation"},
                "marketing": {"marketing"}}.get(a.site, {a.site})
