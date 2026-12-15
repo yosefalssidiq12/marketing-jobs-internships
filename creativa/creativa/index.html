@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مراكز كريتيفا — إبداع مصر الرقمية</title>
+<style>
+:root{--bg:#0b1020;--card:#141b31;--line:#243052;--tx:#eef2ff;--mut:#9fb0d0;--acc:#3ddc97;--acc2:#5b9dff}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#0b1020,#0d1428 40%,#0b1020);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+header{padding:28px 18px 12px;max-width:900px;margin:0 auto}
+h1{margin:0 0 6px;font-size:1.55rem;line-height:1.3}
+.sub{color:var(--mut);font-size:.95rem;margin:0}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;min-width:120px}
+.stat b{display:block;font-size:1.35rem;color:var(--acc)}
+.stat span{color:var(--mut);font-size:.8rem}
+.controls{max-width:900px;margin:16px auto 0;padding:0 18px;display:flex;gap:10px;flex-wrap:wrap}
+input,select{background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:inherit;min-height:46px}
+input{flex:1 1 240px}
+select{flex:0 1 200px}
+main{max-width:900px;margin:0 auto;padding:16px 18px 48px;display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:720px){main{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.card h2{margin:0 0 4px;font-size:1.05rem}
+.gov{color:var(--acc2);font-size:.85rem;margin:0 0 10px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:var(--tx);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.85rem;min-height:38px}
+.chip:hover{border-color:var(--acc)}
+.chip.mail{border-color:#2a4a3a}
+.note{color:var(--mut);font-size:.8rem;margin-top:8px}
+footer{max-width:900px;margin:0 auto;padding:0 18px 40px;color:var(--mut);font-size:.8rem}
+.empty{color:var(--mut);text-align:center;padding:24px}
+a{color:var(--acc2)}
+</style>
+</head>
+<body>
+<header>
+  <h1>مراكز كريتيفا — إبداع مصر الرقمية</h1>
+  <p class="sub">مراكز الإبداع الرقمي التابعة لوزارة الاتصالات وتكنولوجيا المعلومات. القنوات المعروضة هي الرسمية المتحقَّق منها فقط.</p>
+  <div class="stats">
+    <div class="stat"><b id="s1">0</b><span>مركز</span></div>
+    <div class="stat"><b id="s2">0</b><span>محافظة</span></div>
+    <div class="stat"><b id="s3">0</b><span>صفحة رسمية</span></div>
+  </div>
+</header>
+<div class="controls">
+  <input id="q" type="search" placeholder="ابحث باسم المركز أو المحافظة" aria-label="بحث">
+  <select id="g" aria-label="فلترة بالمحافظة"><option value="">كل المحافظات</option></select>
+</div>
+<main id="list"></main>
+<footer>
+  <p>مصادر: creativa.gov.eg/locations · nti.sci.eg/dey/catcrloc.php · creativa.gov.eg/contacts · iti.gov.eg</p>
+  <p>البريد العام لمراكز كريتيفا: <a href="mailto:info@creativa.gov.eg">info@creativa.gov.eg</a> — الخط الساخن لمعهد تكنولوجيا المعلومات: <a href="tel:17002">17002</a>. القنوات الخاصة بكل مركز غير منشورة رسميًا، فلم تُعرض.</p>
+</footer>
+<script>
+const HUBS=[
+{n:"المنيا",e:"Minia",g:"المنيا",u:"https://creativa.gov.eg/locations/minia/",s:"creativa.gov.eg/locations/minia/"},
+{n:"المنوفية",e:"Menoufia",g:"المنوفية",u:"https://creativa.gov.eg/locations/menoufia/",s:"creativa.gov.eg/locations/menoufia/"},
+{n:"الدقهلية — المنصورة",e:"Mansoura",g:"الدقهلية",u:"https://creativa.gov.eg/locations/mansoura/",s:"creativa.gov.eg/locations/mansoura/"},
+{n:"قنا",e:"Qena",g:"قنا",u:"https://creativa.gov.eg/locations/qena/",s:"creativa.gov.eg/locations/qena/"},
+{n:"سوهاج",e:"Sohag",g:"سوهاج",u:"https://creativa.gov.eg/locations/sohag/",s:"creativa.gov.eg/locations/sohag/"},
+{n:"أسوان",e:"Aswan",g:"أسوان",u:"https://creativa.gov.eg/locations/aswan/",s:"creativa.gov.eg/locations/aswan/"},
+{n:"الجيزة — جامعة القاهرة",e:"Cairo University",g:"الجيزة",u:"https://creativa.gov.eg/locations/cairo-university/",s:"creativa.gov.eg/locations/cairo-university/"},
+{n:"الإسكندرية",e:"Alexandria",g:"الإسكندرية",u:"https://creativa.gov.eg/locations/alexandria/",s:"creativa.gov.eg/locations/alexandria/"},
+{n:"القليوبية — بنها",e:"Banha",g:"القليوبية",u:"https://creativa.gov.eg/locations/banha/",s:"creativa.gov.eg/locations/banha/"},
+{n:"بورسعيد",e:"Port Said",g:"بورسعيد",u:"https://creativa.gov.eg/locations/port-said/",s:"creativa.gov.eg/locations/port-said/"},
+{n:"الفيوم",e:"Fayoum",g:"الفيوم",u:"https://creativa.gov.eg/locations/fayoum/",s:"creativa.gov.eg/locations/fayoum/"},
+{n:"بني سويف",e:"Bani Suef",g:"بني سويف",u:"https://creativa.gov.eg/locations/bani-suef/",s:"creativa.gov.eg/locations/bani-suef/"},
+{n:"أسيوط",e:"Asyut",g:"أسيوط",u:"https://www.nti.sci.eg/dey/catcrloc.php",s:"nti.sci.eg/dey/catcrloc.php"},
+{n:"البحيرة — دمنهور",e:"Beheira (Damanhour)",g:"البحيرة",u:"https://www.nti.sci.eg/dey/catcrloc.php",s:"nti.sci.eg/dey/catcrloc.php"},
+{n:"دمياط — رأس البر",e:"Damietta (Ras El-Bar)",g:"دمياط",u:"https://www.nti.sci.eg/dey/catcrloc.php",s:"nti.sci.eg/dey/catcrloc.php"},
+{n:"الغربية — طنطا",e:"Gharbia (Tanta)",g:"الغربية",u:"https://www.nti.sci.eg/dey/catcrloc.php",s:"nti.sci.eg/dey/catcrloc.php"},
+{n:"الإسماعيلية",e:"Ismailia",g:"الإسماعيلية",u:"https://www.nti.sci.eg/dey/catcrloc.php",s:"nti.sci.eg/dey/catcrloc.php"},
+{n:"الوادي الجديد",e:"New Valley",g:"الوادي الجديد",u:"https://www.nti.sci.eg/dey/catcrloc.php",s:"nti.sci.eg/dey/catcrloc.php"},
+{n:"شمال سيناء — العريش",e:"North Sinai (Arish)",g:"شمال سيناء",u:"https://www.nti.sci.eg/dey/catcrloc.php",s:"nti.sci.eg/dey/catcrloc.php"},
+{n:"الشرقية — الزقازيق",e:"Sharqia (Zagazig)",g:"الشرقية",u:"https://www.nti.sci.eg/dey/catcrloc.php",s:"nti.sci.eg/dey/catcrloc.php"}
+];
+const list=document.getElementById('list'),q=document.getElementById('q'),g=document.getElementById('g');
+const govs=[...new Set(HUBS.map(h=>h.g))].sort();
+govs.forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=x;g.appendChild(o)});
+document.getElementById('s1').textContent=HUBS.length;
+document.getElementById('s2').textContent=govs.length;
+document.getElementById('s3').textContent=HUBS.filter(h=>h.u.includes('/locations/')).length;
+function render(){
+  const term=(q.value||'').trim().toLowerCase(), gv=g.value;
+  const rows=HUBS.filter(h=>(!gv||h.g===gv)&&(!term||(h.n+' '+h.e+' '+h.g).toLowerCase().includes(term)));
+  list.innerHTML='';
+  if(!rows.length){const d=document.createElement('div');d.className='empty';d.textContent='مفيش نتايج مطابقة';list.appendChild(d);return}
+  for(const h of rows){
+    const c=document.createElement('article');c.className='card';
+    const t=document.createElement('h2');t.textContent=h.n;c.appendChild(t);
+    const p=document.createElement('p');p.className='gov';p.textContent=h.g+' — '+h.e;c.appendChild(p);
+    const chips=document.createElement('div');chips.className='chips';
+    const a=document.createElement('a');a.className='chip';a.href=h.u;a.target='_blank';a.rel='noopener';a.textContent='الصفحة الرسمية';chips.appendChild(a);
+    const m=document.createElement('a');m.className='chip mail';m.href='mailto:info@creativa.gov.eg?subject='+encodeURIComponent('استفسار عن '+h.n);m.textContent='إيميل عام';chips.appendChild(m);
+    const ph=document.createElement('a');ph.className='chip';ph.href='tel:17002';ph.textContent='17002';chips.appendChild(ph);
+    c.appendChild(chips);
+    const n=document.createElement('p');n.className='note';n.textContent='المصدر: '+h.s;c.appendChild(n);
+    list.appendChild(c);
+  }
+}
+q.addEventListener('input',render);g.addEventListener('change',render);render();
+</script>
+</body>
+</html>
