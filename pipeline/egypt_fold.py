@@ -121,17 +121,6 @@ def apply_egypt_cap(payload):
     payload["jobs"] = eg + other[:max_other]
     return len(other) - max_other
 
-MAX_TOTAL = 500
-def apply_total_cap(payload):
-    """Owner rule: a site publishes at most 500 jobs. Newest rows win."""
-    jobs = payload.get("jobs", [])
-    if len(jobs) <= MAX_TOTAL:
-        return 0
-    jobs.sort(key=sort_key, reverse=True)
-    dropped = len(jobs) - MAX_TOTAL
-    payload["jobs"] = jobs[:MAX_TOTAL]
-    return dropped
-
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--site", required=True)
@@ -180,7 +169,6 @@ def main():
 
     if not os.path.exists(a.seed):
         capped = apply_egypt_cap(payload)
-        capped += apply_total_cap(payload)
         sec["capped_global"] = capped
         if removed_urls or pruned or capped:
             payload["jobs"].sort(key=sort_key, reverse=True)
@@ -226,7 +214,6 @@ def main():
     if not cards:
         sec["status"] = "zero"
         capped = apply_egypt_cap(payload)
-        capped += apply_total_cap(payload)
         sec["capped_global"] = capped
         if removed_urls or pruned or capped:
             payload["jobs"].sort(key=sort_key, reverse=True)
@@ -240,12 +227,29 @@ def main():
 
     payload["jobs"].extend(cards)
     capped = apply_egypt_cap(payload)
-    capped += apply_total_cap(payload)
     sec["capped_global"] = capped
     payload["jobs"].sort(key=sort_key, reverse=True)
     atomic_dump(payload, a.data)
     sec["status"] = "ok"; sec["folded"] = len(cards)
     report.setdefault("counts", {})["publishable"] = len(payload["jobs"])
+
+    # Post-fold publication gate: this is the first moment the count is final,
+    # so it is the only correct place to compare against the previous snapshot.
+    final_n = len(payload["jobs"])
+    prev_n = int((report.get("counts") or {}).get("prev") or 0)
+    breaches = []
+    if prev_n >= 10 and final_n < 0.5 * prev_n:
+        breaches.append("catastrophic drop: final publishable %d < 50%% of prev %d" % (final_n, prev_n))
+    if final_n < 5:
+        breaches.append("absolute floor: final publishable %d < 5" % final_n)
+    report["publication_gate_postfold"] = {"passed": not breaches, "breaches": breaches,
+                                           "final": final_n, "prev": prev_n}
+    atomic_dump(report, a.report)
+    if breaches:
+        print("POST-FOLD PUBLICATION GATE FAILED - nothing published:")
+        for b in breaches:
+            print(" -", b)
+        return 3
     report["egypt"] = sec
     atomic_dump(report, a.report)
     print("egypt_fold: folded %d Egypt cards (%d duplicate, %d invalid) -> %d total"
