@@ -368,8 +368,12 @@ def main():
             breaches.append(f"{s} verification inconclusive: 0 fresh successes out of {len(pool)} eligible rows (outage, bot block, or mass closure - prior snapshot preserved)")
     if fresh_count == 0:
         breaches.append("verification outage: 0 rows freshly verified this run")
-    if len(prev["jobs"]) >= 10 and len(jobs_out) < GATE_MIN_RATIO * len(prev["jobs"]):
-        breaches.append(f"catastrophic drop: publishable {len(jobs_out)} < 50% of prev {len(prev['jobs'])}")
+    # The drop check lives in the post-fold gate (egypt_fold.py), which compares
+    # the FINAL publishable count with the previous published count. Here the
+    # count is still pre-fold, so comparing it to prev would compare two
+    # different moments. The absolute floor stays: an empty collection is a
+    # failure whatever the fold adds.
+    report["counts"]["prev"] = len(prev["jobs"])
     if len(jobs_out) < GATE_MIN_ABSOLUTE:
         breaches.append(f"absolute floor: publishable {len(jobs_out)} < {GATE_MIN_ABSOLUTE}")
     report["publication_gate"] = {"passed": not breaches, "breaches": breaches,
@@ -408,4 +412,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
