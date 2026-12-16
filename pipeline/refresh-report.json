@@ -1,9 +1,9 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-16T08:02:55.005544+00:00",
+  "run_at": "2026-12-16T08:24:09.036030+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 37,
+    "jobicy_status_endpoint": 31,
     "bounded_content_check": 8
   },
   "carried": [
@@ -464,17 +464,23 @@
     "media-buyer-performance-marketing-manager-m-w-d-start-to-fin-66141968",
     "media-buyer-atheel-cx-d76eae33",
     "marketing-strategist-flairstech-ca63db05",
+    "marketing-demand-generation-manager-europe-loadsmart-d422dc2c",
     "marketing-coordinator-m-w-d-siera-20a5e53e",
+    "marketing-and-commercial-specialist-canada-who-gives-a-crap-26db6f2e",
     "junior-social-media-manager-w-m-d-achtberlin-52d523c2",
     "junior-marketing-manager-dach-amboss-5803f380",
     "job-description-marketing-manager-almasahotels-almasahotels-b2a2a39e",
     "intern-working-student-influencer-performance-marketing-dutc-73ef91ab",
     "influencer-marketing-brand-working-student-flybaby-gmbh-271eef9d",
+    "influencer-marketing-account-supervisor-later-fd10d03b",
+    "influencer-marketing-account-lead-later-082cfae7",
     "head-of-growth-amp-performance-marketing-york-towers-852b0df0",
     "growth-marketing-specialist-cyberdefenders-5a258d3c",
     "growth-manager-voodoo-fcc282a4",
     "growth-manager-new-apps-voodoo-6000b806",
     "growth-associate-performance-marketing-end-of-study-internsh-bb37b155",
+    "global-product-marketing-lead-binance-ea0ed8ac",
+    "founding-director-of-marketing-tracebit-d6ecb278",
     "field-marketing-manager-west-ahead-6ba2c484",
     "event-marketing-associate-paddle-5c506b83",
     "digital-marketing-specialist-supercommerce-b099237b",
@@ -483,13 +489,7 @@
     "-a1cf8c54",
     "-69af3f27",
     "-24295ee3",
-    "-1fd31663",
-    "senior-director-of-product-marketing-veriff-e4f809c9",
-    "senior-content-creator-copywriter-kampaign-agency-6741419e",
-    "performance-executive-dentsu-446b6633",
-    "marketing-manager-powerfast-df8cf30a",
-    "marketing-manager-pay-breadfast-7222f63c",
-    "marketing-director-the-global-search-company-076362ec"
+    "-1fd31663"
   ],
   "archived": [],
   "excluded": [
@@ -515,11 +515,10 @@
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 6,
   "counts": {
     "publishable": 500,
     "prev": 500,
-    "fresh": 45,
+    "fresh": 39,
     "carried": 483,
     "archived": 0,
     "excluded": 5
@@ -545,7 +544,7 @@
     },
     "source_counts": {
       "jobicy": 406,
-      "arbeitnow": 878
+      "arbeitnow": 875
     }
   },
   "build_sha256_16": null,
@@ -554,7 +553,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 42,
+    "eligible": 41,
     "promoted": 3,
     "folded": 0,
     "dropped": 0,
@@ -571,15 +570,15 @@
     "status": "ok",
     "reason": null,
     "seed_rows": 655,
-    "folded": 163,
-    "skipped_duplicate": 491,
+    "folded": 166,
+    "skipped_duplicate": 488,
     "skipped_invalid": 0,
     "site": "marketing",
     "source_counts": {
-      "Jobicy": 8,
-      "LinkedIn": 34,
+      "Jobicy": 6,
+      "Wuzzuf": 3,
+      "LinkedIn": 38,
       "Forasna": 42,
-      "Wuzzuf": 2,
       "Workable": 27,
       "Bayt": 21,
       "Tanqeeb": 29
@@ -589,13 +588,13 @@
     "skipped_irrelevant": 1,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 195,
+      "Full-time": 192,
       "Part-time": 8,
       "Contract": 15,
       "Internship": 31,
       "Not stated": 442
     },
     "capped_global": 0,
-    "capped_total": 191
+    "capped_total": 188
   }
 }
