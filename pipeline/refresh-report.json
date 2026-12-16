@@ -1,15 +1,18 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-16T08:24:09.036030+00:00",
+  "run_at": "2026-12-16T18:31:48.592912+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 31,
-    "bounded_content_check": 8
+    "jobicy_status_endpoint": 32,
+    "bounded_content_check": 11
   },
   "carried": [
-    "social-media-content-producer-m-w-d-talenthafen-gmbh-social-media-content-producer-hamburg",
-    "senior-online-marketing-manager-teaching-finance-gmbh-co-kg-remote-senior-online-marketing",
-    "social-media-manager-in-gn-intermate-media-gmbh-social-media-managerin-gn-berlin-421396",
+    "founding-marketing-lead-m-f-x-cortea-ai-founding-marketing-lead-berlin-296151",
+    "seo-specialist-transperfect-remote-seo-specialist-berlin-145852",
+    "senior-creative-strategist-paid-social-online-video-m-f-d-au-senior-creative-strategist-pa",
+    "marketing-manager-brand-events-andercore-marketing-manager-brand-events-berlin-224452",
+    "growth-lead-zelara-ai-growth-lead-berlin-269691",
+    "social-media-manager-in-hkg-capital-gmbh-social-media-managerin-hamburg-263285",
     "seo-aeo-specialist-pavago-b9b42177",
     "growth-marketing-manager-hospitality-and-real-estate-as-home-380fded9",
     "e-commerce-digital-marketing-specialist-galaxy-furniture-04756e8a",
@@ -440,6 +443,7 @@
     "-50e459f4",
     "-3b62b931",
     "werkstudent-m-w-d-im-brand-management-und-social-media-marke-80085603",
+    "vp-marketing-updater-bd82ba7a",
     "vp-marketing-softr-b634befe",
     "social-media-specialist-masar-db5ea448",
     "social-media-specialist-digisay-b31b6c16",
@@ -448,6 +452,7 @@
     "seo-content-team-lead-chain-reaction-de092889",
     "seo-11c4e4d2",
     "senior-social-media-specialist-levntura-4cda9f4a",
+    "senior-product-marketing-manager-m-f-d-kayzen-34b68df8",
     "senior-performance-marketing-manager-m-w-d-zweidigital-gmbh-321dfd83",
     "senior-performance-marketing-manager-b2b-m-w-d-getspecialfas-8b2ad429",
     "senior-media-buyer-hr-egypt-network-hren-b87c14d1",
@@ -458,6 +463,7 @@
     "retail-marketing-specialist-dafeer-fcc4aff1",
     "projektmanager-marketing-agentur-m-w-d-creative-dreams-be2c3808",
     "pharmacist-medical-content-writer-amp-designer-cxperts-e72b20bd",
+    "paid-marketing-lead-search-launch-potato-4cc6f0b7",
     "online-sales-executive-2b6e6b39",
     "media-production-social-media-specialist-digisay-451f408a",
     "media-buyer-zevora-686efa34",
@@ -487,9 +493,9 @@
     "content-creator-arc-marketing-3579492c",
     "brand-management-praktikum-mammaly-7cf9e37d",
     "-a1cf8c54",
-    "-69af3f27",
-    "-24295ee3",
-    "-1fd31663"
+    "social-media-manager-in-gn-intermate-media-gmbh-social-media-managerin-gn-berlin-421396",
+    "social-media-content-producer-m-w-d-talenthafen-gmbh-social-media-content-producer-hamburg",
+    "senior-online-marketing-manager-teaching-finance-gmbh-co-kg-remote-senior-online-marketing"
   ],
   "archived": [],
   "excluded": [
@@ -498,35 +504,32 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "vp-product-marketing-executive-thought-leadership-collibra-169155",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
       "id": "field-marketing-representative-popl-co-168882",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "partner-growth-manager-latam-acceleration-partners-168182",
       "reason": "relevance_duties_unconfirmed"
     },
     {
       "id": "marketing-gtm-data-analyst-deepgram-161415",
       "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "campaign-coordinator-in-influencer-marketing-rsa-media-gmbh-campaign-coordinatorin-influen",
+      "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
+  "prev_jobicy_status_checked": 1,
   "counts": {
     "publishable": 500,
     "prev": 500,
-    "fresh": 39,
-    "carried": 483,
+    "fresh": 43,
+    "carried": 489,
     "archived": 0,
-    "excluded": 5
+    "excluded": 4
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 179,
-      "fresh_success": 21
+      "eligible": 171,
+      "fresh_success": 20
     }
   },
   "publication_gate": {
@@ -543,8 +546,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 406,
-      "arbeitnow": 875
+      "jobicy": 413,
+      "arbeitnow": 859
     }
   },
   "build_sha256_16": null,
@@ -553,12 +556,18 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 41,
-    "promoted": 3,
+    "eligible": 42,
+    "promoted": 2,
     "folded": 0,
-    "dropped": 0,
+    "dropped": 1,
+    "dropped_reasons": [
+      {
+        "jooble_id": "7695174881441044509",
+        "reason": "original_http_404"
+      }
+    ],
     "unchecked": 0,
-    "reverified": 3
+    "reverified": 2
   },
   "publication_gate_postfold": {
     "passed": true,
@@ -575,10 +584,10 @@
     "skipped_invalid": 0,
     "site": "marketing",
     "source_counts": {
-      "Jobicy": 6,
+      "Forasna": 45,
+      "Jobicy": 3,
       "Wuzzuf": 3,
       "LinkedIn": 38,
-      "Forasna": 42,
       "Workable": 27,
       "Bayt": 21,
       "Tanqeeb": 29
@@ -591,10 +600,10 @@
       "Full-time": 192,
       "Part-time": 8,
       "Contract": 15,
-      "Internship": 31,
-      "Not stated": 442
+      "Internship": 33,
+      "Not stated": 450
     },
     "capped_global": 0,
-    "capped_total": 188
+    "capped_total": 198
   }
 }
