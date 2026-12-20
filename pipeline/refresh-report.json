@@ -1,524 +1,1970 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-19T13:43:32.933792+00:00",
+  "run_at": "2026-12-20T08:00:41.626588+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 26,
-    "bounded_content_check": 2
+    "jobicy_status_endpoint": 42,
+    "bounded_content_check": 10
   },
-  "carried": [
-    "praktikum-projektleitung-marketing-kommunikation-pulscom-praktikum-projektleitung-marketin",
-    "cdi-consultant-e-senior-seo-h-f-pixalione-cdi-consultante-senior-seo-h-f-paris-394373",
-    "seo-aeo-specialist-pavago-b9b42177",
-    "growth-marketing-manager-hospitality-and-real-estate-as-home-380fded9",
-    "e-commerce-digital-marketing-specialist-galaxy-furniture-04756e8a",
-    "value-added-services-growth-marketing-manager-visa-3ecf1933",
-    "senior-brand-manager-fmcg-antal-6c6a2ff1",
-    "senior-associate-social-media-egypt-essencemediacom-limited-ef611d75",
-    "senior-associate-seo-mena-essencemediacom-limited-f08deb2e",
-    "online-customer-service-agent-kidswear-brand-6th-of-october--3718ad10",
-    "marketing-specialist-amreyah-cement-4d727daa",
-    "marketing-operations-analyst-b2b-marketing-visa-fa0c61de",
-    "marketing-coordinator-investro-financial-consultant-1843f1c1",
-    "manager-social-media-egypt-essencemediacom-limited-c8822407",
-    "head-of-marketing-fmcg-antal-5a9cfcb4",
-    "digital-marketing-coordinator-688f8448",
-    "acceptance-solutions-growth-marketing-manager-visa-5ffc3510",
-    "solar-energy-marketing-manager-ssc-hr-solutions-9dba400e",
-    "marketing-team-leader-dokki-sye-english-community-3235cb13",
-    "marketing-specialist-tcs-68b8a86a",
-    "marketing-specialist-not-stated-db469d59",
-    "marketing-director-not-stated-a1b5ffc1",
-    "marketing-director-ivein-clinic-6bde6de1",
-    "head-of-content-ivein-clinic-3e88d5ce",
-    "growth-performance-digital-marketing-manager-ivein-clinic-c60dadcd",
-    "digital-marketing-content-creator-alaa-moussa-association-29fd035a",
-    "content-specialist-menu-management-billqode-5a294cad",
-    "senior-marketing-executive-chloride-3d38e4dc",
-    "social-media-manager-not-stated-bb8a2600",
-    "sales-marketing-executive-smart-technology-way-f6c7ba37",
-    "sales-marketing-executive-real-promotion-digital-marketing-a-4cdeb143",
-    "marketing-sales-manager-consulrain-company-for-training-cons-1feb56c0",
-    "marketing-executive-company-f464d7bb",
-    "marketing-executive-abaza-arabian-horses-35a9ef06",
-    "marketing-development-specialist-software-solutions-egypt-ra-6f33251f",
-    "digital-marketing-business-developer-on-air-agency-498754fb",
-    "ai-content-creator-graphic-designer-alfuhod-34695d38",
-    "trade-marketing-specialist-al-ahly-momkn-b44f08bf",
-    "trade-marketing-manager-dawam-9becd07e",
-    "solar-energy-marketing-manager-ssc-881ecb98",
-    "social-media-producer-business-egypt-info-arab-media-2242d8b2",
-    "social-media-moderator-ben-soliman-fe59ba07",
-    "social-media-moderator-banha-or-cairo-sky-city-developments-f4df0aec",
-    "social-media-community-management-specialist-elsaba-group-co-20ee647c",
-    "sales-business-development-digital-marketing-services-on-air-dfadad0c",
-    "pr-and-marketing-specialist-infinity-clinic-pharma-aaf12948",
-    "performance-marketing-specialist-not-stated-08200927",
-    "performance-marketing-lead-etisalat-egypt-76e72f1b",
-    "operations-marketing-coordinator-madar-soft-00f205b4",
-    "marketing-team-leader-al-ahly-momkn-d97642dc",
-    "marketing-officer-amlak-aa4de3de",
-    "marketing-manager-informa-plc-f2f3cfed",
-    "marketing-executive-informa-plc-5dfd3778",
-    "marketing-coordinator-account-manager-it-pillars-381a56f3",
-    "marketing-analyst-visa-a526fd32",
-    "digital-marketing-specialist-elharefa-101f9655",
-    "content-social-media-specialist-banha-or-cairo-sky-city-deve-1e14513c",
-    "category-trade-marketing-manager-beauty-personal-care-omnich-7bd51d18",
-    "brand-manager-selah-eltelmeez-for-publishing-printing-725a9827",
-    "brand-manager-dawam-856b8849",
-    "brand-manager-am-group-62d78084",
-    "brand-activation-associate-manager-africa-export-kraft-heinz-81d5fbea",
-    "assistant-brand-manager-graphic-design-focus-dawam-6ed91c09",
-    "ai-digital-marketing-paid-ads-specialist-not-stated-893075fe",
-    "social-media-content-lead-chemipharm-0f5a9b67",
-    "short-form-video-creator-content-editor-chemipharm-c6aadbbb",
-    "content-creator-specialist-ak-design-concepts-d0b02852",
-    "social-media-specialist-foto-tech-e5456eaa",
-    "seo-geo-specialist-foto-tech-6e5cd264",
-    "sales-marketing-executive-physio-spot-5da28c8d",
-    "sales-marketing-executive-not-stated-9173fcbe",
-    "sales-marketing-executive-euco-a6958cf4",
-    "marketing-senior-specialist-mercedes-benz-ec0f253a",
-    "marketing-executive-not-stated-c4f0238a",
-    "growth-marketing-manager-l-azurde-for-jewelry-88dd6393",
-    "e-commerce-operations-digital-marketing-manager-paramount-ma-e595bba7",
-    "brand-manager-abou-ghaly-motors-419c3a98",
-    "legal-sales-marketing-executive-not-stated-c798893e",
-    "marketing-manager-ragab-group-8c8707d1",
-    "technical-marketing-consultant-m-ller-s-solutions-9bc77299",
-    "sr-salesforce-marketing-cloud-techno-functional-exacttarget--89b079ef",
-    "sr-growth-copywriter-ai-native-manara-678c8270",
-    "sr-brand-manager-premier-service-recruitment-84d85af6",
-    "social-media-specialist-envisions-employment-solutions-4bfcb0a1",
-    "social-media-moderator-virtual-worker-now-inc-0152790c",
-    "social-media-content-creator-specialist-homzmart-e46ce8ab",
-    "seo-specialist-jobs-for-humanity-01b6bba0",
-    "senior-seo-specialist-homzmart-6aa01c69",
-    "senior-performance-marketing-specialist-dubizzle-483f98f0",
-    "senior-performance-marketing-specialist-b2c-almentor-net-e29b0039",
-    "senior-marketing-manager-real-estate-development-majid-al-fu-d80c5c64",
-    "senior-manager-regional-marketing-share-majid-al-futtaim-4876496e",
-    "senior-digital-sales-manager-egypt-top-notch-consultancy-99ad30eb",
-    "senior-digital-marketing-specialist-tafaseel-group-24ed54af",
-    "senior-digital-marketing-specialist-bonbell-c58b0057",
-    "senior-associate-marketing-majid-al-futtaim-ce79aa18",
-    "search-engine-optimization-seo-specialist-dubizzle-f38c95a0",
-    "regional-marketing-manager-fmcg-future-group-13d655bb",
-    "pr-marketing-operations-coordinator-jobs-for-humanity-5ef8ee32",
-    "performance-marketing-specialist-whitecollars-5b94742a",
-    "performance-marketing-manager-dubizzle-edc84fd2",
-    "marketing-specialist-subsidiary-noornation-linah-group-fc758f85",
-    "marketing-specialist-envisions-employment-solutions-7d2ddb4e",
-    "marketing-specialist-b2b-properties-vertical-dubizzle-38556ede",
-    "marketing-senior-specialist-b2b-fitness-wellness-future-grou-bd20257c",
-    "marketing-operations-manager-future-group-5eb5da0c",
-    "marketing-operations-automation-specialist-projectgrowth-bdfeb103",
-    "marketing-manager-seena-for-integrated-services-llc-b2346fa8",
-    "marketing-manager-remote-work-for-a-saudi-company-aroma-city-26082920",
-    "marketing-intern-amanleek-d3d66e9f",
-    "marketing-director-real-estate-development-majid-al-futtaim-1d067084",
-    "marketing-director-future-group-7c197c26",
-    "marketing-communications-specialist-egypt-trella-4cd62ec7",
-    "marketing-and-communications-director-partner-more-07e93164",
-    "manager-performance-marketing-majid-al-futtaim-c809a9ae",
-    "manager-brand-marketing-majid-al-futtaim-75fcac66",
-    "junior-brand-manager-henkel-3ab3254f",
-    "influencer-marketing-specialist-projectgrowth-14a533c6",
-    "growth-marketer-projectgrowth-7a2c5016",
-    "general-sales-marketing-specialist-professional-french-speak-dac49fc0",
-    "front-line-manager-s-m-digital-marketing-4a-genpact-ef726538",
-    "e-commerce-digital-marketing-manager-egyptians-only-kempinsk-ee3e70f5",
-    "director-of-marketing-communication-egyptians-only-kempinski-281f0faa",
-    "digital-marketing-specialist-pinerium-e23f6c41",
-    "digital-marketing-specialist-partner-more-62f1028d",
-    "digital-marketing-specialist-nasr-city-partner-more-37f27342",
-    "digital-marketing-specialist-future-group-a3013b2e",
-    "digital-marketing-specialist-emdad-b2a8b785",
-    "digital-marketing-manager-translation-solutions-future-group-404fff6a",
-    "digital-marketing-manager-future-group-e1c23e93",
-    "digital-marketing-coordinator-projectgrowth-d61e5cf3",
-    "digital-marketing-assistant-virtual-worker-now-inc-2a3b6670",
-    "digital-business-strategist-account-manager-arabybrand-a6488c97",
-    "digital-account-manager-b2b-future-group-08884841",
-    "creative-content-strategist-jobs-for-humanity-833dc006",
-    "content-marketing-supervisor-remote-noory-865b24dd",
-    "business-analyst-digital-banking-migrationit-02763be4",
-    "brand-specialist-e-commerce-strategic-account-management-avs-6265a6cb",
-    "brand-specialist-avs-amazon-vendor-services-souq-com-for-e-c-acc508cf",
-    "brand-manager-subsidiary-cookievore-linah-group-f8b63727",
-    "brand-manager-henkel-b4a9d811",
-    "brand-manager-230-didi-mobility-egypt-llc-f2fa098e",
-    "brand-ambassador-jobs-for-humanity-d8c81c38",
-    "b2b-marketing-specialist-indos-smart-manufacturing-fbd5b925",
-    "associate-social-media-egypt-essencemediacom-limited-c136a96f",
-    "associate-seo-egypt-essencemediacom-limited-abeb13cd",
-    "social-media-video-content-manager-projectgrowth-5208e678",
-    "seo-aeo-specialist-projectgrowth-1e2f2300",
-    "senior-marketing-executive-not-stated-5941918c",
-    "route-to-market-digitalization-manager-mondelez-internationa-74881a8b",
-    "performance-marketing-senior-specialist-sahlpay-2dc710bc",
-    "marketing-manager-not-stated-ddec8e3c",
-    "key-account-manager-marketing-agency-not-stated-c3729d7d",
-    "digital-transformation-manager-ai-lab-orascom-development-eg-448a5250",
-    "digital-sales-manager-inside-sales-m-ller-s-solutions-788abc2b",
-    "affiliate-marketing-partner-it-and-cybersecurity-training-xe-d46d5dbf",
-    "digital-marketing-and-growth-team-leader-gahez-digital-marke-4fae0348",
-    "brand-designer-ak-design-concepts-be55a343",
-    "trade-marketing-boost-graduate-program-henkel-27cabe10",
-    "social-media-manager-ai-first-the-job-portal-1e19848f",
-    "seo-manager-chain-reaction-73f3fca1",
-    "seo-account-manager-huzzle-f30b6c62",
-    "senior-performance-marketing-specialist-gathern-124b4a0e",
-    "senior-performance-marketing-specialist-chain-reaction-e7c8ccf0",
-    "senior-performance-marketing-specialist-b2b-lead-generation--e54e9018",
-    "senior-performance-marketing-manager-leads-chain-reaction-72b3abd7",
-    "senior-performance-marketing-b2b-dopay-9af803d0",
-    "senior-marketing-specialist-company-68b9d8a3",
-    "senior-marketing-specialist-b2b-dubizzle-mena-549be868",
-    "senior-marketing-specialist-advansys-21b09e34",
-    "senior-marketing-social-media-specialist-company-8d20d438",
-    "senior-digital-marketing-specialist-company-a218d5c6",
-    "senior-cvm-and-marketing-analysis-ssc-hr-solutions-03fcd5f7",
-    "senior-adtech-and-digital-marketing-ssc-hr-solutions-97926e8e",
-    "search-engine-optimization-seo-specialist-dubizzle-mena-34b48651",
-    "performance-marketing-specialist-chain-reaction-b63430f1",
-    "marketing-specialist-company-9a6c975b",
-    "marketing-specialist-b2b-properties-vertical-dubizzle-mena-d1ee3395",
-    "marketing-manager-company-97e0d34e",
-    "marketing-director-ssc-hr-solutions-8caaf9fc",
-    "junior-marketing-coordinator-drivyn-egypt-4c6dbefc",
-    "influencer-marketing-specialist-not-stated-bb612e98",
-    "digital-marketing-specialist-hivac-0e4ef89b",
-    "digital-marketing-specialist-eva-pharma-bc047875",
-    "digital-marketing-specialist-easykash-7a4a1f20",
-    "digital-marketing-lead-egypt-education-platform-8623287c",
-    "brand-manager-linah-group-7e2a24ed",
-    "brand-experience-specialist-eva-pharma-aff9474c",
-    "sr-associate-s-m-digital-marketing-5b-genpact-a374a1ac",
-    "senior-marketing-executive-canadian-international-school-059c0333",
-    "senior-cvm-and-marketing-analysis-ssc-2e926b40",
-    "senior-adtech-and-digital-marketing-ssc-069a9c4d",
-    "pr-marketing-specialist-nano-shield-f558eff0",
-    "performance-marketing-lead-nawy-real-estate-28dc7456",
-    "multimedia-designer-video-editing-motion-graphics-ai-content-f8701abb",
-    "marketing-team-lead-company-ca28ccd5",
-    "marketing-specialist-fruitful-solutions-1ec3bd3e",
-    "marketing-manager-dphish-b69ac1b7",
-    "marketing-director-ssc-5edc73f5",
-    "marketing-coordinator-my-way-4b624059",
-    "junior-marketing-executive-canadian-international-school-bf41f782",
-    "english-seo-content-lead-nawy-real-estate-37783fdc",
-    "dahleez-company-9c3df82d",
-    "social-media-marketing-specialist-iaoai-0e7e711b",
-    "seo-specialist-aloy-hybrid-battery-a3d47658",
-    "senior-marketing-specialist-nasr-city-company-366bd983",
-    "marketing-intelligence-supervisor-heidelberg-materials-b06ca3d3",
-    "content-quality-moderation-specialist-go-mama-accda4af",
-    "branding-designer-perfect-design-firm-5f1f6adc",
-    "brand-activation-events-coordinator-indiana-drinks-for-tradi-c9d34b9e",
-    "tele-marketing-agent-zeus-71ebecb0",
-    "social-media-specialist-mazaya-developments-cd1314ba",
-    "senior-sales-and-marketing-executive-casa-homes-40720327",
-    "senior-digital-marketing-executive-orascom-development-egypt-1afd5637",
-    "marketing-manager-comex-engineering-company-dcc07bcb",
-    "employer-branding-people-experience-senior-specialist-nawy-r-bc017c51",
-    "ai-powered-customer-experience-digital-platform-specialist-c-14733a71",
-    "product-marketing-manager-projectgrowth-5c0d9da8",
-    "social-media-specialist-not-stated-3bbd4295",
-    "social-media-manager-egyware-2b606027",
-    "senior-seo-specialist-chain-reaction-dd66bc6b",
-    "marketing-specialist-the-dutch-egyptian-capri-a15ab4e8",
-    "brand-manager-space-shapers-539474e3",
-    "social-media-monitoring-executive-carma-d61b4e0b",
-    "social-media-moderator-e-commerce-coordinator-mehrail-a8e0061b",
-    "social-media-content-specialist-company-9e485544",
-    "marketing-manager-africa-advertising-agency-7ea2fb48",
-    "marketing-growth-manager-not-stated-9e68cb36",
-    "growth-marketing-business-development-specialist-tahalip-36e33c4d",
-    "fashion-content-strategist-social-media-planner-mehrail-5d9b4b0b",
-    "content-creator-specialist-appcorp-15d7f8ea",
-    "automotive-digital-marketing-manager-united-arab-04383191",
-    "account-manager-marketing-palmera-agriculture-investment-e37dec36",
-    "visual-written-content-creator-remotely-busma-adv-725b358c",
-    "visual-merchandising-in-store-branding-lead-max-muscle-078594d0",
-    "turkish-content-moderator-oworkers-2e6923ba",
-    "trade-marketing-supervisor-fmcg-my-way-b7e39bc1",
-    "trade-marketing-specialist-vision-cosmetics-c47df265",
-    "trade-marketing-specialist-cairo-zinox-master-150628a4",
-    "trade-marketing-lead-max-muscle-bc9d4e86",
-    "trade-marketing-display-specialist-zagazig-oppo-egypt-2d35b408",
-    "tourism-content-specialist-day-tours-egypt-b11ace72",
-    "tele-marketing-agent-qmove-9a40255a",
-    "tele-marketing-agent-cold-calling-inforise-computer-964241a2",
-    "technical-marketing-head-engineer-technobit-group-d9ba64d9",
-    "tar-dawaa-8b64c185",
-    "talent-marketing-professional-cleopatra-developments-3d87ffe9",
-    "spanish-content-moderator-oworkers-2693edea",
-    "social-media-supervisor-cleopatra-hospitals-group-3c9f8b67",
-    "social-media-specialist-wham-clinics-8d602fe4",
-    "social-media-specialist-neurix-f7ca48f3",
-    "social-media-specialist-medix-llc-75ba8adf",
-    "social-media-specialist-leap-development-hub-dd11c2ae",
-    "social-media-specialist-floyd-clothing-5f093803",
-    "social-media-specialist-era-solutions-aeb91956",
-    "social-media-specialist-education-financial-markets-wuzzuf-8e9c824b",
-    "social-media-specialist-confidential-d6982ce5",
-    "social-media-specialist-ak-design-concepts-695dcc03",
-    "social-media-moderator-oya-1aafaf01",
-    "social-media-moderator-oppo-egypt-d5daba6c",
-    "social-media-moderator-octovate-508a8447",
-    "social-media-moderator-groovy-medical-spa-71689c92",
-    "social-media-moderator-german-exporter-77840e0a",
-    "social-media-meta-ads-specialist-kopp-beauty-a865c63b",
-    "social-media-marketing-specialist-confidential-e788f1c1",
-    "social-media-manager-vision-group-eg-a13af6ee",
-    "social-media-manager-nature-s-rule-egypt-llc-7a2f4abb",
-    "social-media-manager-ezelink-0c8417e6",
-    "social-media-manager-confidential-7bdd359d",
-    "social-media-digital-marketing-specialist-tourism-remote-aff-95041719",
-    "social-media-content-creator-darwish-co-74ce1ef8",
-    "seo-marketing-specialist-lasirena-group-4f9b4f88",
-    "seo-crm-it-specialist-keb-international-group-f87b47b1",
-    "senior-social-media-marketing-specialist-aeng-6b239782",
-    "senior-social-media-digital-marketing-specialist-euro-motors-36edb1c6",
-    "senior-media-buyer-vision-cosmetics-23faf5d6",
-    "senior-marketing-specialist-not-stated-bedfac79",
-    "senior-marketing-specialist-mecca-co-a1d07ef1",
-    "senior-marketing-specialist-leeds-77090bc7",
-    "senior-marketing-specialist-ilock-899baede",
-    "senior-marketing-specialist-alestesmaria-holding-company-5b621a9c",
-    "senior-marketing-executive-karnak-group-1ce1fd51",
-    "senior-marketing-analyst-elabd-foods-e807b13a",
-    "senior-influencer-affiliate-marketing-executive-not-stated-ea9bfa4d",
-    "senior-executive-digital-marketing-media-buying-e-commerce-r-a245671d",
-    "senior-e-marketing-specialist-riyada-d4ac5c34",
-    "senior-digital-marketing-specialist-oya-051a9f97",
-    "senior-digital-marketing-specialist-max-muscle-1c946d87",
-    "senior-content-creator-turath-real-estate-279f2fac",
-    "senior-business-development-specialist-marketing-creative-se-fa859618",
-    "senior-brand-manager-fmcg-cosmetics-not-stated-ef6485b4",
-    "sales-team-leader-software-digital-solutions-confidential-c4ed751d",
-    "sales-marketing-manager-sales-marketing-manager-64db008f",
-    "sales-marketing-manager-gahbiz-com-8744d7d9",
-    "sales-marketing-executive-target-egypt-e1000695",
-    "sales-marketing-executive-shabbir-ahmed-ali-sons-co-b0325855",
-    "sales-marketing-executive-nexora-c4cb710c",
-    "sales-marketing-executive-modern-print-shop-ab7372fa",
-    "sales-marketing-executive-intertrade-co-5f3277f1",
-    "sales-marketing-executive-china-carlink-43852df3",
-    "sales-and-marketing-manager-wuzzuf-6499a98d",
-    "sales-and-marketing-manager-indiana-drinks-for-trading-0ed3a9ac",
-    "sales-and-marketing-manager-dental-healthcare-le-dentiste-br-656c5939",
-    "project-manager-btl-marketing-activations-care-direct-8d30460b",
-    "product-marketing-specialist-al-amal-al-sharif-for-plastic-3500cb47",
-    "product-marketing-development-specialist-fmcg-my-way-412d3132",
-    "performance-media-buyer-connect-6-group-4e521170",
-    "performance-marketing-specialist-carina-wear-5d9f1126",
-    "outdoor-medical-marketing-representative-sigma-scan-6623bc43",
-    "outdoor-marketing-specialist-ansary-laboratories-a6d3495d",
-    "organic-content-creator-seo-almosafer-eec4057d",
-    "operations-team-leaders-content-moderation-customer-service--9dcff486",
-    "oneai-2081e377",
-    "medical-marketing-specialist-upper-egypt-area-infinity-clini-b0ea8ced",
-    "medical-marketing-specialist-delta-area-infinity-clinic-phar-e76ea3a7",
-    "medical-marketing-specialist-cairo-area-infinity-clinic-phar-82f9f4e9",
-    "medical-marketing-specialist-alexandria-area-infinity-clinic-84c81ccb",
-    "media-buyer-sye-english-community-b0b67c68",
-    "media-buyer-sky-city-developments-d60d047c",
-    "media-buyer-genpact-cadb138c",
-    "media-buyer-callcentro-850bf20f",
-    "marketing-supervisor-cleopatra-developments-65aa3b4c",
-    "marketing-supervisor-cairoscan-3a943017",
-    "marketing-specialist-tamweely-408afc5e",
-    "marketing-specialist-software-house-solution-e47b2755",
-    "marketing-specialist-ogm-6272afde",
-    "marketing-specialist-nagwa-6c113ded",
-    "marketing-specialist-infinity-clinic-pharma-b525f6bf",
-    "marketing-specialist-icareer-basharsoft-adb686c2",
-    "marketing-specialist-horeca-star-530281a4",
-    "marketing-specialist-happy-vision-d20e29de",
-    "marketing-specialist-el-mostakbal-co-714ef569",
-    "marketing-specialist-egyptianeuropean-7484bda2",
-    "marketing-specialist-content-creation-shopify-la-maison-7bef3942",
-    "marketing-specialist-confidential-33793df1",
-    "marketing-specialist-cleopatra-developments-0fd43945",
-    "marketing-service-chemist-torrecid-egypt-sae-c7ef49f3",
-    "marketing-manager-wadi-group-4eb1ff94",
-    "marketing-manager-voom-prop-tech-8afcf858",
-    "marketing-manager-real-estate-maalem-group-346f02b5",
-    "marketing-manager-power-fast-eg-22b6cc81",
-    "marketing-manager-mena-for-contracting-trading-c966517a",
-    "marketing-manager-masar-international-trading-agencies-50f40cff",
-    "marketing-manager-lavita-developments-7a0c1ba9",
-    "marketing-manager-knowledgecity-937cea99",
-    "marketing-manager-kandil-steel-a9d2a09c",
-    "marketing-manager-food-beverages-not-stated-c12c1667",
-    "marketing-manager-everest-properties-8a68fa87",
-    "marketing-manager-elretag-cosmetic-839242a8",
-    "marketing-manager-electro-pi-05d051ca",
-    "marketing-manager-ecemi-da148761",
-    "marketing-manager-airzone-egypt-acdbbc0f",
-    "marketing-intelligence-specialist-amreyah-cement-514b7e79",
-    "marketing-executive-jessour-misr-96951477",
-    "marketing-director-khaled-khoshala-for-industry-and-trading--6f9b570a",
-    "marketing-coordinator-skyhit-972b9574",
-    "marketing-coordinator-fmcg-my-way-c28558b0",
-    "marketing-coordinator-egyptian-packaging-and-plastic-systems-bc566217",
-    "marketing-communications-manager-amreyah-cement-c5b23593",
-    "marketing-business-development-representative-sentrick-anima-a9f37649",
-    "marketing-business-development-executive-part-time-uk-compan-afdf3f47",
-    "marketing-and-digital-media-zamzam-constructions-4e0ddbe7",
-    "marketing-and-business-development-specialist-leap-developme-9c7dd0eb",
-    "marketing-agent-outdoor-qmove-65df1019",
-    "marketing-agent-goldenmena-502a466b",
-    "junior-social-media-specialist-el-ahlyia-health-care-for-med-89bd3f39",
-    "junior-marketing-and-sales-specialist-speed-advertising-agen-c3435a4d",
-    "junior-digital-marketing-specialist-mindset-776ea1cd",
-    "influencer-marketing-associate-bixdo-edd2e6b7",
-    "health-content-ambassador-rinnit-0fdcebc0",
-    "guest-relations-marketing-executive-not-stated-276cf0ce",
-    "growth-digital-manager-not-stated-5aa4673f",
-    "group-marketing-manager-hands-on-digital-marketing-futec-2818d2bf",
-    "group-branding-visual-merchandising-specialist-futec-e9c87021",
-    "graphic-designer-marketing-executive-rockal-0d983bee",
-    "graphic-designer-fashion-brand-ai-visuals-floyd-clothing-a7714bc1",
-    "global-trade-marketing-manager-pharmacies-akhnaton-trading-a-a4ab9972",
-    "freelance-media-buyer-drivo-46ac45f0",
-    "erp-sales-marketing-specialist-hmt-for-monetary-and-tax-510f141c",
-    "ecommerce-seo-specialist-etisal-retail-care-feb7e2d0",
-    "e-commerce-media-buyer-specialist-bluestars-5656f563",
-    "digital-transformation-manager-kandil-industries-7f08d814",
-    "digital-marketing-specialist-supercommerce-b099237b",
-    "digital-marketing-specialist-sales-marketing-manager-f9834f15",
-    "digital-marketing-specialist-roseline-11a3b7c4",
-    "digital-marketing-specialist-not-stated-a98799a5",
-    "digital-marketing-specialist-b2b-tech-ai-excellence-gate-82a749c5",
-    "digital-marketing-manager-sera-group-daeffe25",
-    "digital-marketing-manager-real-estate-maalem-group-477acf88",
-    "digital-marketing-manager-raya-distribution-1cc27847",
-    "digital-marketing-manager-part-time-kna-50ad126f",
-    "digital-marketing-manager-lumiere-group-llc-6f87e9f8",
-    "digital-marketing-manager-lotus-for-food-industries-fcf64f55",
-    "digital-marketing-manager-egyptian-company-for-cosmetics-efb5af04",
-    "digital-marketing-manager-blyro-fb1abafe",
-    "digital-marketing-executive-not-stated-7076611c",
-    "digital-marketing-content-creation-specialist-rushways-53fbbab3",
-    "digital-marketing-and-operations-specialist-bse-9711ea57",
-    "digital-marketing-ai-specialist-gmd-ce6f18ad",
-    "digital-marketer-and-video-editor-zero-industries-2bec4c4c",
-    "digital-brand-manager-laser-hair-removal-wham-clinics-72068be6",
-    "digital-and-offline-marketing-specialist-zerocarbon-66005642",
-    "digital-account-executive-i-m-rubiks-c786c933",
-    "dental-content-creator-shiny-white-dental-center-2bf02bc8",
-    "crm-retention-marketing-lead-boutiqaat-a2209ac9",
-    "copy-content-writer-misr-elkheir-foundation-b9b1c8c0",
-    "content-research-specialist-not-stated-81e33fb5",
-    "content-creator-specialist-pnj-egy-1cff4675",
-    "content-creator-specialist-parkville-pharmaceuticals-4d5ecbbb",
-    "content-creator-specialist-nagada-325549eb",
-    "content-creator-specialist-jimm-beauty-lounge-87c33c3d",
-    "content-creator-on-camera-presenter-minister-fitness-pharma-ef58acfa",
-    "content-creator-neurix-3624b075",
-    "content-creator-mostafa-askar-604e9c2e",
-    "content-creator-foto-tech-ce2d96f3",
-    "content-creator-eps-c5b0d1bd",
-    "content-creative-manager-associate-not-stated-62fc3728",
-    "confidential-a702b37b",
-    "communications-team-lead-marketing-scope-ship-c-r-e-w-cda42a97",
-    "business-development-marketing-coordinator-greenedge-consult-f5b4180f",
-    "business-development-manager-marketing-btl-services-care-dir-7f9a1032",
-    "brand-manager-vision-cosmetics-5c5c19c4",
-    "brand-manager-misr-elkheir-foundation-5548ea66",
-    "brand-manager-fmcg-my-way-58273a7e",
-    "brand-manager-fmcg-food-home-care-my-way-ba061dba",
-    "brand-manager-cosmetics-line-semak-7e276430",
-    "automotive-digital-marketing-specialist-us-used-car-market-c-fabaff1f",
-    "assistant-brand-manager-savola-c6cdfd9a",
-    "assistant-brand-manager-parkville-pharmaceuticals-5fa32486",
-    "ai-content-creator-video-social-media-advertising-kopp-beaut-7f442716",
-    "-50e459f4",
-    "-3b62b931",
-    "werkstudent-m-w-d-im-brand-management-und-social-media-marke-80085603",
-    "vp-marketing-updater-bd82ba7a",
-    "vp-marketing-softr-b634befe",
-    "social-media-specialist-masar-db5ea448",
-    "social-media-specialist-digisay-b31b6c16",
-    "social-media-marketing-manager-in-mit-berufserfahrung-jenpix-9e07cdb4",
-    "social-media-marketing-intern-four-brand-720d3810",
-    "seo-content-team-lead-chain-reaction-de092889",
-    "seo-11c4e4d2",
-    "senior-social-media-specialist-levntura-4cda9f4a",
-    "senior-product-marketing-manager-m-f-d-kayzen-34b68df8",
-    "senior-performance-marketing-manager-m-w-d-zweidigital-gmbh-321dfd83",
-    "senior-performance-marketing-manager-b2b-m-w-d-getspecialfas-8b2ad429",
-    "senior-media-buyer-hr-egypt-network-hren-b87c14d1",
-    "senior-media-buye-not-stated-c4a534c4",
-    "senior-marketing-manager-studentgator-7a0c2c3d",
-    "senior-brand-manager-cairo-3a-group-4d73c499",
-    "revenue-growth-specialist-klivvr-9311021e",
-    "retail-marketing-specialist-dafeer-fcc4aff1",
-    "projektmanager-marketing-agentur-m-w-d-creative-dreams-be2c3808",
-    "pharmacist-medical-content-writer-amp-designer-cxperts-e72b20bd",
-    "paid-marketing-lead-search-launch-potato-4cc6f0b7",
-    "online-sales-executive-2b6e6b39",
-    "media-production-social-media-specialist-digisay-451f408a",
-    "media-buyer-zevora-686efa34",
-    "media-buyer-performance-marketing-manager-m-w-d-start-to-fin-66141968",
-    "media-buyer-atheel-cx-d76eae33",
-    "marketing-strategist-flairstech-ca63db05",
-    "marketing-demand-generation-manager-europe-loadsmart-d422dc2c",
-    "marketing-coordinator-m-w-d-siera-20a5e53e",
-    "marketing-and-commercial-specialist-canada-who-gives-a-crap-26db6f2e",
-    "junior-social-media-manager-w-m-d-achtberlin-52d523c2",
-    "junior-marketing-manager-dach-amboss-5803f380",
-    "job-description-marketing-manager-almasahotels-almasahotels-b2a2a39e",
-    "intern-working-student-influencer-performance-marketing-dutc-73ef91ab",
-    "influencer-marketing-brand-working-student-flybaby-gmbh-271eef9d",
-    "influencer-marketing-account-supervisor-later-fd10d03b",
-    "influencer-marketing-account-lead-later-082cfae7",
-    "head-of-growth-amp-performance-marketing-york-towers-852b0df0",
-    "growth-marketing-specialist-cyberdefenders-5a258d3c",
-    "growth-manager-voodoo-fcc282a4",
-    "growth-manager-new-apps-voodoo-6000b806",
-    "growth-associate-performance-marketing-end-of-study-internsh-bb37b155",
-    "global-product-marketing-lead-binance-ea0ed8ac",
-    "founding-director-of-marketing-tracebit-d6ecb278",
-    "field-marketing-manager-west-ahead-6ba2c484",
-    "event-marketing-associate-paddle-5c506b83",
-    "content-creator-arc-marketing-3579492c",
-    "brand-management-praktikum-mammaly-7cf9e37d",
-    "-a1cf8c54"
+  "carried": [],
+  "archived": [
+    {
+      "id": "praktikum-projektleitung-marketing-kommunikation-pulscom-praktikum-projektleitung-marketin",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "trade-marketing-data-intern-f-h-withings-trade-marketing-data-intern-f-h-issy-les-moulinea",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "cdi-consultant-e-senior-seo-h-f-pixalione-cdi-consultante-senior-seo-h-f-paris-394373",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "seo-aeo-specialist-pavago-b9b42177",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "growth-marketing-manager-hospitality-and-real-estate-as-home-380fded9",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "e-commerce-digital-marketing-specialist-galaxy-furniture-04756e8a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "value-added-services-growth-marketing-manager-visa-3ecf1933",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-brand-manager-fmcg-antal-6c6a2ff1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-associate-social-media-egypt-essencemediacom-limited-ef611d75",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-associate-seo-mena-essencemediacom-limited-f08deb2e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "online-customer-service-agent-kidswear-brand-6th-of-october--3718ad10",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-specialist-amreyah-cement-4d727daa",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-operations-analyst-b2b-marketing-visa-fa0c61de",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-coordinator-investro-financial-consultant-1843f1c1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "manager-social-media-egypt-essencemediacom-limited-c8822407",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "head-of-marketing-fmcg-antal-5a9cfcb4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-coordinator-688f8448",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "acceptance-solutions-growth-marketing-manager-visa-5ffc3510",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "solar-energy-marketing-manager-ssc-hr-solutions-9dba400e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-team-leader-dokki-sye-english-community-3235cb13",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-specialist-tcs-68b8a86a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-specialist-not-stated-db469d59",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-director-not-stated-a1b5ffc1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-director-ivein-clinic-6bde6de1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "head-of-content-ivein-clinic-3e88d5ce",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "growth-performance-digital-marketing-manager-ivein-clinic-c60dadcd",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-content-creator-alaa-moussa-association-29fd035a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "content-specialist-menu-management-billqode-5a294cad",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-marketing-executive-chloride-3d38e4dc",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-manager-not-stated-bb8a2600",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sales-marketing-executive-smart-technology-way-f6c7ba37",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sales-marketing-executive-real-promotion-digital-marketing-a-4cdeb143",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-sales-manager-consulrain-company-for-training-cons-1feb56c0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-executive-company-f464d7bb",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-executive-abaza-arabian-horses-35a9ef06",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-development-specialist-software-solutions-egypt-ra-6f33251f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-business-developer-on-air-agency-498754fb",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-content-creator-graphic-designer-alfuhod-34695d38",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "trade-marketing-specialist-al-ahly-momkn-b44f08bf",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "trade-marketing-manager-dawam-9becd07e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "solar-energy-marketing-manager-ssc-881ecb98",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-producer-business-egypt-info-arab-media-2242d8b2",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-moderator-ben-soliman-fe59ba07",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-moderator-banha-or-cairo-sky-city-developments-f4df0aec",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-community-management-specialist-elsaba-group-co-20ee647c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sales-business-development-digital-marketing-services-on-air-dfadad0c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "pr-and-marketing-specialist-infinity-clinic-pharma-aaf12948",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "performance-marketing-specialist-not-stated-08200927",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "performance-marketing-lead-etisalat-egypt-76e72f1b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "operations-marketing-coordinator-madar-soft-00f205b4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-team-leader-al-ahly-momkn-d97642dc",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-officer-amlak-aa4de3de",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-informa-plc-f2f3cfed",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-executive-informa-plc-5dfd3778",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-coordinator-account-manager-it-pillars-381a56f3",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-analyst-visa-a526fd32",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-specialist-elharefa-101f9655",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "content-social-media-specialist-banha-or-cairo-sky-city-deve-1e14513c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "category-trade-marketing-manager-beauty-personal-care-omnich-7bd51d18",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "brand-manager-selah-eltelmeez-for-publishing-printing-725a9827",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "brand-manager-dawam-856b8849",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "brand-manager-am-group-62d78084",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "brand-activation-associate-manager-africa-export-kraft-heinz-81d5fbea",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "assistant-brand-manager-graphic-design-focus-dawam-6ed91c09",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-digital-marketing-paid-ads-specialist-not-stated-893075fe",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-content-lead-chemipharm-0f5a9b67",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "short-form-video-creator-content-editor-chemipharm-c6aadbbb",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "content-creator-specialist-ak-design-concepts-d0b02852",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-specialist-foto-tech-e5456eaa",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "seo-geo-specialist-foto-tech-6e5cd264",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sales-marketing-executive-physio-spot-5da28c8d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sales-marketing-executive-not-stated-9173fcbe",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sales-marketing-executive-euco-a6958cf4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-senior-specialist-mercedes-benz-ec0f253a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-executive-not-stated-c4f0238a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "growth-marketing-manager-l-azurde-for-jewelry-88dd6393",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "e-commerce-operations-digital-marketing-manager-paramount-ma-e595bba7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "brand-manager-abou-ghaly-motors-419c3a98",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "legal-sales-marketing-executive-not-stated-c798893e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-ragab-group-8c8707d1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "technical-marketing-consultant-m-ller-s-solutions-9bc77299",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sr-salesforce-marketing-cloud-techno-functional-exacttarget--89b079ef",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sr-growth-copywriter-ai-native-manara-678c8270",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sr-brand-manager-premier-service-recruitment-84d85af6",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-specialist-envisions-employment-solutions-4bfcb0a1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-moderator-virtual-worker-now-inc-0152790c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-content-creator-specialist-homzmart-e46ce8ab",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "seo-specialist-jobs-for-humanity-01b6bba0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-seo-specialist-homzmart-6aa01c69",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-performance-marketing-specialist-dubizzle-483f98f0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-performance-marketing-specialist-b2c-almentor-net-e29b0039",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-marketing-manager-real-estate-development-majid-al-fu-d80c5c64",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-manager-regional-marketing-share-majid-al-futtaim-4876496e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-digital-sales-manager-egypt-top-notch-consultancy-99ad30eb",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-digital-marketing-specialist-tafaseel-group-24ed54af",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-digital-marketing-specialist-bonbell-c58b0057",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-associate-marketing-majid-al-futtaim-ce79aa18",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "search-engine-optimization-seo-specialist-dubizzle-f38c95a0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "regional-marketing-manager-fmcg-future-group-13d655bb",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "pr-marketing-operations-coordinator-jobs-for-humanity-5ef8ee32",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "performance-marketing-specialist-whitecollars-5b94742a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "performance-marketing-manager-dubizzle-edc84fd2",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-specialist-subsidiary-noornation-linah-group-fc758f85",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-specialist-envisions-employment-solutions-7d2ddb4e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-specialist-b2b-properties-vertical-dubizzle-38556ede",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-senior-specialist-b2b-fitness-wellness-future-grou-bd20257c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-operations-manager-future-group-5eb5da0c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-operations-automation-specialist-projectgrowth-bdfeb103",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-seena-for-integrated-services-llc-b2346fa8",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-remote-work-for-a-saudi-company-aroma-city-26082920",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-intern-amanleek-d3d66e9f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-director-real-estate-development-majid-al-futtaim-1d067084",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-director-future-group-7c197c26",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-communications-specialist-egypt-trella-4cd62ec7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-and-communications-director-partner-more-07e93164",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "manager-performance-marketing-majid-al-futtaim-c809a9ae",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "manager-brand-marketing-majid-al-futtaim-75fcac66",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "junior-brand-manager-henkel-3ab3254f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "influencer-marketing-specialist-projectgrowth-14a533c6",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "growth-marketer-projectgrowth-7a2c5016",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "general-sales-marketing-specialist-professional-french-speak-dac49fc0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "front-line-manager-s-m-digital-marketing-4a-genpact-ef726538",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "e-commerce-digital-marketing-manager-egyptians-only-kempinsk-ee3e70f5",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "director-of-marketing-communication-egyptians-only-kempinski-281f0faa",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-specialist-pinerium-e23f6c41",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-specialist-partner-more-62f1028d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-specialist-nasr-city-partner-more-37f27342",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-specialist-future-group-a3013b2e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-specialist-emdad-b2a8b785",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-manager-translation-solutions-future-group-404fff6a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-manager-future-group-e1c23e93",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-coordinator-projectgrowth-d61e5cf3",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-assistant-virtual-worker-now-inc-2a3b6670",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-business-strategist-account-manager-arabybrand-a6488c97",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-account-manager-b2b-future-group-08884841",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "creative-content-strategist-jobs-for-humanity-833dc006",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "content-marketing-supervisor-remote-noory-865b24dd",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "business-analyst-digital-banking-migrationit-02763be4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "brand-specialist-e-commerce-strategic-account-management-avs-6265a6cb",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "brand-specialist-avs-amazon-vendor-services-souq-com-for-e-c-acc508cf",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "brand-manager-subsidiary-cookievore-linah-group-f8b63727",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "brand-manager-henkel-b4a9d811",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "brand-manager-230-didi-mobility-egypt-llc-f2fa098e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "brand-ambassador-jobs-for-humanity-d8c81c38",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "b2b-marketing-specialist-indos-smart-manufacturing-fbd5b925",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "associate-social-media-egypt-essencemediacom-limited-c136a96f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "associate-seo-egypt-essencemediacom-limited-abeb13cd",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-video-content-manager-projectgrowth-5208e678",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "seo-aeo-specialist-projectgrowth-1e2f2300",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-marketing-executive-not-stated-5941918c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "route-to-market-digitalization-manager-mondelez-internationa-74881a8b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "performance-marketing-senior-specialist-sahlpay-2dc710bc",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-not-stated-ddec8e3c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "key-account-manager-marketing-agency-not-stated-c3729d7d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-transformation-manager-ai-lab-orascom-development-eg-448a5250",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-sales-manager-inside-sales-m-ller-s-solutions-788abc2b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "affiliate-marketing-partner-it-and-cybersecurity-training-xe-d46d5dbf",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-and-growth-team-leader-gahez-digital-marke-4fae0348",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "brand-designer-ak-design-concepts-be55a343",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "trade-marketing-boost-graduate-program-henkel-27cabe10",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-manager-ai-first-the-job-portal-1e19848f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "seo-manager-chain-reaction-73f3fca1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "seo-account-manager-huzzle-f30b6c62",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-performance-marketing-specialist-gathern-124b4a0e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-performance-marketing-specialist-chain-reaction-e7c8ccf0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-performance-marketing-specialist-b2b-lead-generation--e54e9018",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-performance-marketing-manager-leads-chain-reaction-72b3abd7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-performance-marketing-b2b-dopay-9af803d0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-marketing-specialist-company-68b9d8a3",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-marketing-specialist-b2b-dubizzle-mena-549be868",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-marketing-specialist-advansys-21b09e34",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-marketing-social-media-specialist-company-8d20d438",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-digital-marketing-specialist-company-a218d5c6",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-cvm-and-marketing-analysis-ssc-hr-solutions-03fcd5f7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-adtech-and-digital-marketing-ssc-hr-solutions-97926e8e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "search-engine-optimization-seo-specialist-dubizzle-mena-34b48651",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "performance-marketing-specialist-chain-reaction-b63430f1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-specialist-company-9a6c975b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-specialist-b2b-properties-vertical-dubizzle-mena-d1ee3395",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-company-97e0d34e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-director-ssc-hr-solutions-8caaf9fc",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "junior-marketing-coordinator-drivyn-egypt-4c6dbefc",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "influencer-marketing-specialist-not-stated-bb612e98",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-specialist-hivac-0e4ef89b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-specialist-eva-pharma-bc047875",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-specialist-easykash-7a4a1f20",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-lead-egypt-education-platform-8623287c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "brand-manager-linah-group-7e2a24ed",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "brand-experience-specialist-eva-pharma-aff9474c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sr-associate-s-m-digital-marketing-5b-genpact-a374a1ac",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-marketing-executive-canadian-international-school-059c0333",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-cvm-and-marketing-analysis-ssc-2e926b40",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-adtech-and-digital-marketing-ssc-069a9c4d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "pr-marketing-specialist-nano-shield-f558eff0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "performance-marketing-lead-nawy-real-estate-28dc7456",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "multimedia-designer-video-editing-motion-graphics-ai-content-f8701abb",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-team-lead-company-ca28ccd5",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-specialist-fruitful-solutions-1ec3bd3e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-dphish-b69ac1b7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-director-ssc-5edc73f5",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-coordinator-my-way-4b624059",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "junior-marketing-executive-canadian-international-school-bf41f782",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "english-seo-content-lead-nawy-real-estate-37783fdc",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "dahleez-company-9c3df82d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-marketing-specialist-iaoai-0e7e711b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "seo-specialist-aloy-hybrid-battery-a3d47658",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-marketing-specialist-nasr-city-company-366bd983",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-intelligence-supervisor-heidelberg-materials-b06ca3d3",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "content-quality-moderation-specialist-go-mama-accda4af",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "branding-designer-perfect-design-firm-5f1f6adc",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "brand-activation-events-coordinator-indiana-drinks-for-tradi-c9d34b9e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "tele-marketing-agent-zeus-71ebecb0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-specialist-mazaya-developments-cd1314ba",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-sales-and-marketing-executive-casa-homes-40720327",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-digital-marketing-executive-orascom-development-egypt-1afd5637",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-comex-engineering-company-dcc07bcb",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "employer-branding-people-experience-senior-specialist-nawy-r-bc017c51",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-powered-customer-experience-digital-platform-specialist-c-14733a71",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-marketing-manager-projectgrowth-5c0d9da8",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-specialist-not-stated-3bbd4295",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-manager-egyware-2b606027",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-seo-specialist-chain-reaction-dd66bc6b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-specialist-the-dutch-egyptian-capri-a15ab4e8",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "brand-manager-space-shapers-539474e3",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-monitoring-executive-carma-d61b4e0b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-moderator-e-commerce-coordinator-mehrail-a8e0061b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-content-specialist-company-9e485544",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-africa-advertising-agency-7ea2fb48",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-growth-manager-not-stated-9e68cb36",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "growth-marketing-business-development-specialist-tahalip-36e33c4d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "fashion-content-strategist-social-media-planner-mehrail-5d9b4b0b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "content-creator-specialist-appcorp-15d7f8ea",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "automotive-digital-marketing-manager-united-arab-04383191",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "account-manager-marketing-palmera-agriculture-investment-e37dec36",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "visual-written-content-creator-remotely-busma-adv-725b358c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "visual-merchandising-in-store-branding-lead-max-muscle-078594d0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "turkish-content-moderator-oworkers-2e6923ba",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "trade-marketing-supervisor-fmcg-my-way-b7e39bc1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "trade-marketing-specialist-vision-cosmetics-c47df265",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "trade-marketing-specialist-cairo-zinox-master-150628a4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "trade-marketing-lead-max-muscle-bc9d4e86",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "trade-marketing-display-specialist-zagazig-oppo-egypt-2d35b408",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "tourism-content-specialist-day-tours-egypt-b11ace72",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "tele-marketing-agent-qmove-9a40255a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "tele-marketing-agent-cold-calling-inforise-computer-964241a2",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "technical-marketing-head-engineer-technobit-group-d9ba64d9",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "tar-dawaa-8b64c185",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "talent-marketing-professional-cleopatra-developments-3d87ffe9",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "spanish-content-moderator-oworkers-2693edea",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-supervisor-cleopatra-hospitals-group-3c9f8b67",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-specialist-wham-clinics-8d602fe4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-specialist-neurix-f7ca48f3",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-specialist-medix-llc-75ba8adf",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-specialist-leap-development-hub-dd11c2ae",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-specialist-floyd-clothing-5f093803",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-specialist-era-solutions-aeb91956",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-specialist-education-financial-markets-wuzzuf-8e9c824b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-specialist-confidential-d6982ce5",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-specialist-ak-design-concepts-695dcc03",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-moderator-oya-1aafaf01",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-moderator-oppo-egypt-d5daba6c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-moderator-octovate-508a8447",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-moderator-groovy-medical-spa-71689c92",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-moderator-german-exporter-77840e0a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-meta-ads-specialist-kopp-beauty-a865c63b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-marketing-specialist-confidential-e788f1c1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-manager-vision-group-eg-a13af6ee",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-manager-nature-s-rule-egypt-llc-7a2f4abb",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-manager-ezelink-0c8417e6",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-manager-confidential-7bdd359d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-digital-marketing-specialist-tourism-remote-aff-95041719",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-content-creator-darwish-co-74ce1ef8",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "seo-marketing-specialist-lasirena-group-4f9b4f88",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "seo-crm-it-specialist-keb-international-group-f87b47b1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-social-media-marketing-specialist-aeng-6b239782",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-social-media-digital-marketing-specialist-euro-motors-36edb1c6",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-media-buyer-vision-cosmetics-23faf5d6",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-marketing-specialist-not-stated-bedfac79",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-marketing-specialist-mecca-co-a1d07ef1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-marketing-specialist-leeds-77090bc7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-marketing-specialist-ilock-899baede",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-marketing-specialist-alestesmaria-holding-company-5b621a9c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-marketing-executive-karnak-group-1ce1fd51",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-marketing-analyst-elabd-foods-e807b13a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-influencer-affiliate-marketing-executive-not-stated-ea9bfa4d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-executive-digital-marketing-media-buying-e-commerce-r-a245671d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-e-marketing-specialist-riyada-d4ac5c34",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-digital-marketing-specialist-oya-051a9f97",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-digital-marketing-specialist-max-muscle-1c946d87",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-content-creator-turath-real-estate-279f2fac",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-business-development-specialist-marketing-creative-se-fa859618",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-brand-manager-fmcg-cosmetics-not-stated-ef6485b4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sales-team-leader-software-digital-solutions-confidential-c4ed751d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sales-marketing-manager-sales-marketing-manager-64db008f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sales-marketing-manager-gahbiz-com-8744d7d9",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sales-marketing-executive-target-egypt-e1000695",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sales-marketing-executive-shabbir-ahmed-ali-sons-co-b0325855",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sales-marketing-executive-nexora-c4cb710c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sales-marketing-executive-modern-print-shop-ab7372fa",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sales-marketing-executive-intertrade-co-5f3277f1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sales-marketing-executive-china-carlink-43852df3",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sales-and-marketing-manager-wuzzuf-6499a98d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sales-and-marketing-manager-indiana-drinks-for-trading-0ed3a9ac",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sales-and-marketing-manager-dental-healthcare-le-dentiste-br-656c5939",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-manager-btl-marketing-activations-care-direct-8d30460b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-marketing-specialist-al-amal-al-sharif-for-plastic-3500cb47",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-marketing-development-specialist-fmcg-my-way-412d3132",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "performance-media-buyer-connect-6-group-4e521170",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "performance-marketing-specialist-carina-wear-5d9f1126",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "outdoor-medical-marketing-representative-sigma-scan-6623bc43",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "outdoor-marketing-specialist-ansary-laboratories-a6d3495d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "organic-content-creator-seo-almosafer-eec4057d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "operations-team-leaders-content-moderation-customer-service--9dcff486",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "oneai-2081e377",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "medical-marketing-specialist-upper-egypt-area-infinity-clini-b0ea8ced",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "medical-marketing-specialist-delta-area-infinity-clinic-phar-e76ea3a7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "medical-marketing-specialist-cairo-area-infinity-clinic-phar-82f9f4e9",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "medical-marketing-specialist-alexandria-area-infinity-clinic-84c81ccb",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "media-buyer-sye-english-community-b0b67c68",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "media-buyer-sky-city-developments-d60d047c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "media-buyer-genpact-cadb138c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "media-buyer-callcentro-850bf20f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-supervisor-cleopatra-developments-65aa3b4c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-supervisor-cairoscan-3a943017",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-specialist-tamweely-408afc5e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-specialist-software-house-solution-e47b2755",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-specialist-ogm-6272afde",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-specialist-nagwa-6c113ded",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-specialist-infinity-clinic-pharma-b525f6bf",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-specialist-icareer-basharsoft-adb686c2",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-specialist-horeca-star-530281a4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-specialist-happy-vision-d20e29de",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-specialist-el-mostakbal-co-714ef569",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-specialist-egyptianeuropean-7484bda2",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-specialist-content-creation-shopify-la-maison-7bef3942",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-specialist-confidential-33793df1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-specialist-cleopatra-developments-0fd43945",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-service-chemist-torrecid-egypt-sae-c7ef49f3",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-wadi-group-4eb1ff94",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-voom-prop-tech-8afcf858",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-real-estate-maalem-group-346f02b5",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-power-fast-eg-22b6cc81",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-mena-for-contracting-trading-c966517a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-masar-international-trading-agencies-50f40cff",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-lavita-developments-7a0c1ba9",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-knowledgecity-937cea99",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-kandil-steel-a9d2a09c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-food-beverages-not-stated-c12c1667",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-everest-properties-8a68fa87",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-elretag-cosmetic-839242a8",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-electro-pi-05d051ca",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-ecemi-da148761",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-manager-airzone-egypt-acdbbc0f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-intelligence-specialist-amreyah-cement-514b7e79",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-executive-jessour-misr-96951477",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-director-khaled-khoshala-for-industry-and-trading--6f9b570a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-coordinator-skyhit-972b9574",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-coordinator-fmcg-my-way-c28558b0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-coordinator-egyptian-packaging-and-plastic-systems-bc566217",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-communications-manager-amreyah-cement-c5b23593",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-business-development-representative-sentrick-anima-a9f37649",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-business-development-executive-part-time-uk-compan-afdf3f47",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-and-digital-media-zamzam-constructions-4e0ddbe7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-and-business-development-specialist-leap-developme-9c7dd0eb",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-agent-outdoor-qmove-65df1019",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-agent-goldenmena-502a466b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "junior-social-media-specialist-el-ahlyia-health-care-for-med-89bd3f39",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "junior-marketing-and-sales-specialist-speed-advertising-agen-c3435a4d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "junior-digital-marketing-specialist-mindset-776ea1cd",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "influencer-marketing-associate-bixdo-edd2e6b7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "health-content-ambassador-rinnit-0fdcebc0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "guest-relations-marketing-executive-not-stated-276cf0ce",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "growth-digital-manager-not-stated-5aa4673f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "group-marketing-manager-hands-on-digital-marketing-futec-2818d2bf",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "group-branding-visual-merchandising-specialist-futec-e9c87021",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "graphic-designer-marketing-executive-rockal-0d983bee",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "graphic-designer-fashion-brand-ai-visuals-floyd-clothing-a7714bc1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "global-trade-marketing-manager-pharmacies-akhnaton-trading-a-a4ab9972",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "freelance-media-buyer-drivo-46ac45f0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "erp-sales-marketing-specialist-hmt-for-monetary-and-tax-510f141c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ecommerce-seo-specialist-etisal-retail-care-feb7e2d0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "e-commerce-media-buyer-specialist-bluestars-5656f563",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-transformation-manager-kandil-industries-7f08d814",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-specialist-supercommerce-b099237b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-specialist-sales-marketing-manager-f9834f15",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-specialist-roseline-11a3b7c4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-specialist-not-stated-a98799a5",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-specialist-b2b-tech-ai-excellence-gate-82a749c5",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-manager-sera-group-daeffe25",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-manager-real-estate-maalem-group-477acf88",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-manager-raya-distribution-1cc27847",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-manager-part-time-kna-50ad126f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-manager-lumiere-group-llc-6f87e9f8",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-manager-lotus-for-food-industries-fcf64f55",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-manager-egyptian-company-for-cosmetics-efb5af04",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-manager-blyro-fb1abafe",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-executive-not-stated-7076611c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-content-creation-specialist-rushways-53fbbab3",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-and-operations-specialist-bse-9711ea57",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketing-ai-specialist-gmd-ce6f18ad",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-marketer-and-video-editor-zero-industries-2bec4c4c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-brand-manager-laser-hair-removal-wham-clinics-72068be6",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-and-offline-marketing-specialist-zerocarbon-66005642",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "digital-account-executive-i-m-rubiks-c786c933",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "dental-content-creator-shiny-white-dental-center-2bf02bc8",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "crm-retention-marketing-lead-boutiqaat-a2209ac9",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "copy-content-writer-misr-elkheir-foundation-b9b1c8c0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "content-research-specialist-not-stated-81e33fb5",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "content-creator-specialist-pnj-egy-1cff4675",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "content-creator-specialist-parkville-pharmaceuticals-4d5ecbbb",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "content-creator-specialist-nagada-325549eb",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "content-creator-specialist-jimm-beauty-lounge-87c33c3d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "content-creator-on-camera-presenter-minister-fitness-pharma-ef58acfa",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "content-creator-neurix-3624b075",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "content-creator-mostafa-askar-604e9c2e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "content-creator-foto-tech-ce2d96f3",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "content-creator-eps-c5b0d1bd",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "content-creative-manager-associate-not-stated-62fc3728",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "confidential-a702b37b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "communications-team-lead-marketing-scope-ship-c-r-e-w-cda42a97",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "business-development-marketing-coordinator-greenedge-consult-f5b4180f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "business-development-manager-marketing-btl-services-care-dir-7f9a1032",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "brand-manager-vision-cosmetics-5c5c19c4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "brand-manager-misr-elkheir-foundation-5548ea66",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "brand-manager-fmcg-my-way-58273a7e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "brand-manager-fmcg-food-home-care-my-way-ba061dba",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "brand-manager-cosmetics-line-semak-7e276430",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "automotive-digital-marketing-specialist-us-used-car-market-c-fabaff1f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "assistant-brand-manager-savola-c6cdfd9a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "assistant-brand-manager-parkville-pharmaceuticals-5fa32486",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ai-content-creator-video-social-media-advertising-kopp-beaut-7f442716",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "-50e459f4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "-3b62b931",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "werkstudent-m-w-d-im-brand-management-und-social-media-marke-80085603",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "vp-marketing-updater-bd82ba7a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "vp-marketing-softr-b634befe",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-specialist-masar-db5ea448",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-specialist-digisay-b31b6c16",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-marketing-manager-in-mit-berufserfahrung-jenpix-9e07cdb4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-marketing-intern-four-brand-720d3810",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "seo-content-team-lead-chain-reaction-de092889",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "seo-11c4e4d2",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-social-media-specialist-levntura-4cda9f4a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-product-marketing-manager-m-f-d-kayzen-34b68df8",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-performance-marketing-manager-m-w-d-zweidigital-gmbh-321dfd83",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-performance-marketing-manager-b2b-m-w-d-getspecialfas-8b2ad429",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-media-buyer-hr-egypt-network-hren-b87c14d1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-media-buye-not-stated-c4a534c4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-marketing-manager-studentgator-7a0c2c3d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-brand-manager-cairo-3a-group-4d73c499",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "revenue-growth-specialist-klivvr-9311021e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "retail-marketing-specialist-dafeer-fcc4aff1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "projektmanager-marketing-agentur-m-w-d-creative-dreams-be2c3808",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "pharmacist-medical-content-writer-amp-designer-cxperts-e72b20bd",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "paid-marketing-lead-search-launch-potato-4cc6f0b7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "online-sales-executive-2b6e6b39",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "media-production-social-media-specialist-digisay-451f408a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "media-buyer-zevora-686efa34",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "media-buyer-performance-marketing-manager-m-w-d-start-to-fin-66141968",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "media-buyer-atheel-cx-d76eae33",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-strategist-flairstech-ca63db05",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-demand-generation-manager-europe-loadsmart-d422dc2c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-coordinator-m-w-d-siera-20a5e53e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "marketing-and-commercial-specialist-canada-who-gives-a-crap-26db6f2e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "junior-social-media-manager-w-m-d-achtberlin-52d523c2",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "junior-marketing-manager-dach-amboss-5803f380",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "job-description-marketing-manager-almasahotels-almasahotels-b2a2a39e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "intern-working-student-influencer-performance-marketing-dutc-73ef91ab",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "influencer-marketing-brand-working-student-flybaby-gmbh-271eef9d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "influencer-marketing-account-supervisor-later-fd10d03b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "influencer-marketing-account-lead-later-082cfae7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "head-of-growth-amp-performance-marketing-york-towers-852b0df0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "growth-marketing-specialist-cyberdefenders-5a258d3c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "growth-manager-voodoo-fcc282a4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "growth-manager-new-apps-voodoo-6000b806",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "growth-associate-performance-marketing-end-of-study-internsh-bb37b155",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "global-product-marketing-lead-binance-ea0ed8ac",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "founding-director-of-marketing-tracebit-d6ecb278",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "field-marketing-manager-west-ahead-6ba2c484",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "event-marketing-associate-paddle-5c506b83",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "content-creator-arc-marketing-3579492c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "brand-management-praktikum-mammaly-7cf9e37d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "-a1cf8c54",
+      "reason": "absent from fresh fetch and verification stale"
+    }
   ],
-  "archived": [],
   "excluded": [
     {
+      "id": "customer-growth-manager-cloudbeds-155788",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "field-marketing-representative-popl-co-168882",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "growth-management-intern-w-m-d-liqid-lig-growth-management-intern-berlin-363237",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "senior-product-marketing-manager-treasury-m-f-agicap-senior-product-marketing-manager-trea",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 3,
+  "prev_jobicy_status_checked": 13,
   "counts": {
     "publishable": 500,
     "prev": 500,
-    "fresh": 28,
-    "carried": 482,
-    "archived": 0,
-    "excluded": 3
+    "fresh": 52,
+    "carried": 0,
+    "archived": 483,
+    "excluded": 2
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 123,
-      "fresh_success": 21
+      "eligible": 149,
+      "fresh_success": 23
     }
   },
   "publication_gate": {
@@ -535,20 +1981,28 @@
       ]
     },
     "source_counts": {
-      "jobicy": 386,
-      "arbeitnow": 846
+      "jobicy": 382,
+      "arbeitnow": 879
     }
   },
   "build_sha256_16": null,
   "jooble": {
-    "status": "failed",
-    "reason": "fold output invalid; base publication restored",
+    "status": "ok",
+    "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": null,
-    "promoted": 0,
-    "folded": 0,
-    "dropped": 0
+    "eligible": 39,
+    "promoted": 2,
+    "folded": 2,
+    "dropped": 1,
+    "dropped_reasons": [
+      {
+        "jooble_id": "b099237b1f860878",
+        "reason": "original_http_404"
+      }
+    ],
+    "unchecked": 0,
+    "reverified": 0
   },
   "publication_gate_postfold": {
     "passed": true,
@@ -560,17 +2014,19 @@
     "status": "ok",
     "reason": null,
     "seed_rows": 655,
-    "folded": 166,
-    "skipped_duplicate": 488,
+    "folded": 644,
+    "skipped_duplicate": 10,
     "skipped_invalid": 0,
     "site": "marketing",
     "source_counts": {
-      "Forasna": 45,
-      "Jobicy": 3,
-      "Wuzzuf": 3,
-      "LinkedIn": 38,
-      "Workable": 27,
-      "Bayt": 21,
+      "Bayt": 164,
+      "Wuzzuf": 289,
+      "Arbeitnow": 16,
+      "Jobicy": 14,
+      "LinkedIn": 54,
+      "Forasna": 49,
+      "Jooble": 1,
+      "Workable": 28,
       "Tanqeeb": 29
     },
     "removed_duplicate_urls": 0,
@@ -578,13 +2034,13 @@
     "skipped_irrelevant": 1,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 190,
-      "Part-time": 7,
-      "Contract": 12,
+      "Full-time": 206,
+      "Part-time": 8,
+      "Contract": 13,
       "Internship": 29,
-      "Not stated": 438
+      "Not stated": 442
     },
     "capped_global": 0,
-    "capped_total": 176
+    "capped_total": 198
   }
 }
