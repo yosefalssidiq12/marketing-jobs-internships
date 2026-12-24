@@ -1,13 +1,37 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-23T15:21:46.196795+00:00",
+  "run_at": "2026-12-24T15:15:32.526384+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 25,
-    "bounded_content_check": 9
+    "jobicy_status_endpoint": 26,
+    "bounded_content_check": 7
   },
   "carried": [],
   "archived": [
+    {
+      "id": "praxissemester-im-bereich-marketing-sose27-m-w-d-uniqbit-ag-praxissemester-im-bereich-mark",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "trainee-redaktion-journalismus-seo-m-w-d-pd-media-remote-trainee-redaktion-journalismus-se",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "werkstudent-marketing-content-creation-employer-branding-m-w-remote-werkstudent-marketing-",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "referent-online-marketing-m-w-d-optigr-n-international-ag-referent-online-marketing-krauch",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "seo-geo-manager-m-w-d-local-search-ki-sichtbarkeit-pdm-solut-seo-geo-manager-local-search-",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "social-media-manager-m-w-d-schwerpunkt-video-meta-google-ads-social-media-manager-schwerpu",
+      "reason": "carried verification older than 0d"
+    },
     {
       "id": "seo-aeo-specialist-pavago-b9b42177",
       "reason": "absent from fresh fetch and verification stale"
@@ -1929,43 +1953,11 @@
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "visiting-founders-associate-marketing-m-w-d-sunpeak-capital-visiting-founders-associate-ma",
+      "id": "marketing-manager-germany-sierra-remote-marketing-manager-germany-290917",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "vice-president-marketing-all-genders-nfon-vice-president-marketing-all-genders-munich-1565",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "senior-marketing-manager-m-w-d-birdsview-gmbh-senior-marketing-manager-dusseldorf-126181",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "senior-marketing-manager-germany-interim-m-w-d-fastned-senior-marketing-manager-germany-in",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "online-content-marketing-m-w-d-stelldirvor-gmbh-online-content-marketing-munich-439776",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "marketing-manager-m-w-d-teilzeit-30-std-woche-little-dot-stu-marketing-manager-teilzeit-30",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "marketing-customer-advisor-uk-market-m-f-d-augletics-gmbh-marketing-customer-advisor-uk-ma",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "junior-content-creation-all-genders-miss-germany-studios-gmb-junior-content-creation-all-g",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "growth-marketing-manager-m-w-d-papke-consulting-gmbh-growth-marketing-manager-munster-3394",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "creative-strategist-paid-social-m-w-d-start-to-finish-consul-creative-strategist-paid-soci",
+      "id": "marketing-manager-france-sierra-marketing-manager-france-paris-169135",
       "reason": "absent from fresh fetch and verification stale"
     }
   ],
@@ -1973,30 +1965,22 @@
     {
       "id": "principal-partner-marketing-manager-zocks-170827",
       "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "principal-technical-marketing-engineer-zscaler-170559",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "werkstudent-bwl-marketing-projektmanagement-m-w-d-alphatrail-werkstudent-bwl-marketing-pro",
-      "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 6,
+  "prev_jobicy_status_checked": 5,
   "counts": {
     "publishable": 500,
     "prev": 500,
-    "fresh": 34,
+    "fresh": 33,
     "carried": 0,
-    "archived": 490,
-    "excluded": 3
+    "archived": 488,
+    "excluded": 1
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 144,
-      "fresh_success": 25
+      "eligible": 155,
+      "fresh_success": 22
     }
   },
   "publication_gate": {
@@ -2013,8 +1997,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 388,
-      "arbeitnow": 871
+      "jobicy": 382,
+      "arbeitnow": 886
     }
   },
   "build_sha256_16": null,
@@ -2023,7 +2007,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 40,
+    "eligible": 38,
     "promoted": 2,
     "folded": 2,
     "dropped": 1,
@@ -2066,13 +2050,13 @@
     "skipped_irrelevant": 1,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 191,
-      "Part-time": 8,
-      "Contract": 14,
-      "Internship": 30,
-      "Not stated": 441
+      "Full-time": 197,
+      "Part-time": 7,
+      "Contract": 11,
+      "Internship": 29,
+      "Not stated": 439
     },
     "capped_global": 0,
-    "capped_total": 184
+    "capped_total": 183
   }
 }
