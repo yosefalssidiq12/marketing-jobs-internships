@@ -1,35 +1,35 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-24T15:15:32.526384+00:00",
+  "run_at": "2026-12-25T15:21:30.722406+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 26,
-    "bounded_content_check": 7
+    "jobicy_status_endpoint": 29,
+    "bounded_content_check": 6
   },
   "carried": [],
   "archived": [
     {
-      "id": "praxissemester-im-bereich-marketing-sose27-m-w-d-uniqbit-ag-praxissemester-im-bereich-mark",
+      "id": "demand-growth-manager-f-m-d-adjoe-demand-growth-manager-hamburg-367141",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "trainee-redaktion-journalismus-seo-m-w-d-pd-media-remote-trainee-redaktion-journalismus-se",
+      "id": "founders-associate-marketing-m-w-d-planeco-founders-associate-marketing-germany-44036",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "werkstudent-marketing-content-creation-employer-branding-m-w-remote-werkstudent-marketing-",
+      "id": "werkstudent-social-media-content-creation-mensch-wppmedia-werkstudent-social-media-content",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "referent-online-marketing-m-w-d-optigr-n-international-ag-referent-online-marketing-krauch",
+      "id": "senior-seo-geo-manager-w-m-d-liqid-lig-senior-seo-geo-manager-berlin-255728",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "seo-geo-manager-m-w-d-local-search-ki-sichtbarkeit-pdm-solut-seo-geo-manager-local-search-",
+      "id": "senior-sea-manager-paid-search-w-m-d-liqid-lig-senior-sea-manager-paid-search-berlin-30650",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "social-media-manager-m-w-d-schwerpunkt-video-meta-google-ads-social-media-manager-schwerpu",
+      "id": "marketing-manager-campaigns-crm-all-genders-gotphoto-marketing-manager-campaigns-crm-all-g",
       "reason": "carried verification older than 0d"
     },
     {
@@ -1951,36 +1951,23 @@
     {
       "id": "brand-management-praktikum-mammaly-7cf9e37d",
       "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "marketing-manager-germany-sierra-remote-marketing-manager-germany-290917",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "marketing-manager-france-sierra-marketing-manager-france-paris-169135",
-      "reason": "absent from fresh fetch and verification stale"
     }
   ],
-  "excluded": [
-    {
-      "id": "principal-partner-marketing-manager-zocks-170827",
-      "reason": "relevance_duties_unconfirmed"
-    }
-  ],
+  "excluded": [],
   "errors": [],
-  "prev_jobicy_status_checked": 5,
+  "prev_jobicy_status_checked": 12,
   "counts": {
     "publishable": 500,
     "prev": 500,
-    "fresh": 33,
+    "fresh": 35,
     "carried": 0,
-    "archived": 488,
-    "excluded": 1
+    "archived": 486,
+    "excluded": 0
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 155,
-      "fresh_success": 22
+      "eligible": 172,
+      "fresh_success": 23
     }
   },
   "publication_gate": {
@@ -1997,7 +1984,7 @@
       ]
     },
     "source_counts": {
-      "jobicy": 382,
+      "jobicy": 373,
       "arbeitnow": 886
     }
   },
@@ -2007,7 +1994,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 38,
+    "eligible": 39,
     "promoted": 2,
     "folded": 2,
     "dropped": 1,
@@ -2052,11 +2039,11 @@
     "type_counts": {
       "Full-time": 197,
       "Part-time": 7,
-      "Contract": 11,
+      "Contract": 13,
       "Internship": 29,
       "Not stated": 439
     },
     "capped_global": 0,
-    "capped_total": 183
+    "capped_total": 185
   }
 }
