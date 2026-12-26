@@ -1,35 +1,35 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-25T15:21:30.722406+00:00",
+  "run_at": "2026-12-26T14:34:18.375585+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 29,
-    "bounded_content_check": 6
+    "jobicy_status_endpoint": 24,
+    "bounded_content_check": 5
   },
   "carried": [],
   "archived": [
     {
-      "id": "demand-growth-manager-f-m-d-adjoe-demand-growth-manager-hamburg-367141",
+      "id": "seo-geo-lead-w-m-d-enpal-seo-geo-lead-berlin-159710",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "founders-associate-marketing-m-w-d-planeco-founders-associate-marketing-germany-44036",
+      "id": "social-media-manager-in-airtaxi-express-ag-social-media-managerin-cologne-118030",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "werkstudent-social-media-content-creation-mensch-wppmedia-werkstudent-social-media-content",
+      "id": "senior-field-marketing-manager-emea-uk-cohere-senior-field-marketing-manager-emea-uk-germa",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "senior-seo-geo-manager-w-m-d-liqid-lig-senior-seo-geo-manager-berlin-255728",
+      "id": "junior-campaign-manager-influencer-marketing-cpg-freelance-g-remote-junior-campaign-manage",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "senior-sea-manager-paid-search-w-m-d-liqid-lig-senior-sea-manager-paid-search-berlin-30650",
+      "id": "product-marketing-manager-m-f-d-berlitz-product-marketing-manager-berlin-358913",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "marketing-manager-campaigns-crm-all-genders-gotphoto-marketing-manager-campaigns-crm-all-g",
+      "id": "senior-performance-marketer-google-ads-m-w-d-hypofriend-gmbh-senior-performance-marketer-g",
       "reason": "carried verification older than 0d"
     },
     {
@@ -1953,21 +1953,26 @@
       "reason": "absent from fresh fetch and verification stale"
     }
   ],
-  "excluded": [],
+  "excluded": [
+    {
+      "id": "affiliate-marketing-manager-latam-acceleration-partners-171572",
+      "reason": "relevance_duties_unconfirmed"
+    }
+  ],
   "errors": [],
-  "prev_jobicy_status_checked": 12,
+  "prev_jobicy_status_checked": 11,
   "counts": {
     "publishable": 500,
     "prev": 500,
-    "fresh": 35,
+    "fresh": 29,
     "carried": 0,
     "archived": 486,
-    "excluded": 0
+    "excluded": 1
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 172,
-      "fresh_success": 23
+      "eligible": 168,
+      "fresh_success": 20
     }
   },
   "publication_gate": {
@@ -1984,8 +1989,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 373,
-      "arbeitnow": 886
+      "jobicy": 386,
+      "arbeitnow": 873
     }
   },
   "build_sha256_16": null,
@@ -2037,13 +2042,13 @@
     "skipped_irrelevant": 1,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 197,
+      "Full-time": 190,
       "Part-time": 7,
-      "Contract": 13,
-      "Internship": 29,
+      "Contract": 12,
+      "Internship": 31,
       "Not stated": 439
     },
     "capped_global": 0,
-    "capped_total": 185
+    "capped_total": 179
   }
 }
