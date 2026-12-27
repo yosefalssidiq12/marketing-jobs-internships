@@ -1,35 +1,27 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-26T14:34:18.375585+00:00",
+  "run_at": "2026-12-27T14:57:30.512749+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 24,
-    "bounded_content_check": 5
+    "bounded_content_check": 4
   },
   "carried": [],
   "archived": [
     {
-      "id": "seo-geo-lead-w-m-d-enpal-seo-geo-lead-berlin-159710",
+      "id": "praktikant-in-brand-product-marketing-m-w-d-amperecloud-gmbh-praktikantin-brand-product-ma",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "social-media-manager-in-airtaxi-express-ag-social-media-managerin-cologne-118030",
+      "id": "paid-social-analytics-manager-m-w-d-everdrop-gmbh-paid-social-analytics-manager-munchen-16",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "senior-field-marketing-manager-emea-uk-cohere-senior-field-marketing-manager-emea-uk-germa",
+      "id": "senior-social-media-manager-mensch-wppmedia-senior-social-media-manager-mensch-cologne-446",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "junior-campaign-manager-influencer-marketing-cpg-freelance-g-remote-junior-campaign-manage",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "product-marketing-manager-m-f-d-berlitz-product-marketing-manager-berlin-358913",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "senior-performance-marketer-google-ads-m-w-d-hypofriend-gmbh-senior-performance-marketer-g",
+      "id": "praktikum-newsletter-schreiben-medical-writing-content-marke-praktikum-newsletter-schreibe",
       "reason": "carried verification older than 0d"
     },
     {
@@ -1955,24 +1947,28 @@
   ],
   "excluded": [
     {
+      "id": "field-event-marketing-manager-apac-singapore-deepgram-172086",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "affiliate-marketing-manager-latam-acceleration-partners-171572",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 11,
+  "prev_jobicy_status_checked": 14,
   "counts": {
     "publishable": 500,
     "prev": 500,
-    "fresh": 29,
+    "fresh": 28,
     "carried": 0,
-    "archived": 486,
-    "excluded": 1
+    "archived": 484,
+    "excluded": 2
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 168,
-      "fresh_success": 20
+      "eligible": 139,
+      "fresh_success": 23
     }
   },
   "publication_gate": {
@@ -1989,8 +1985,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 386,
-      "arbeitnow": 873
+      "jobicy": 396,
+      "arbeitnow": 876
     }
   },
   "build_sha256_16": null,
@@ -2042,13 +2038,13 @@
     "skipped_irrelevant": 1,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 190,
+      "Full-time": 191,
       "Part-time": 7,
       "Contract": 12,
-      "Internship": 31,
+      "Internship": 29,
       "Not stated": 439
     },
     "capped_global": 0,
-    "capped_total": 179
+    "capped_total": 178
   }
 }
