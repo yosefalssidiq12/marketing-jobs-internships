@@ -1,27 +1,27 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-27T14:57:30.512749+00:00",
+  "run_at": "2026-12-28T18:19:59.986924+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 24,
-    "bounded_content_check": 4
+    "jobicy_status_endpoint": 35,
+    "bounded_content_check": 14
   },
   "carried": [],
   "archived": [
     {
-      "id": "praktikant-in-brand-product-marketing-m-w-d-amperecloud-gmbh-praktikantin-brand-product-ma",
+      "id": "field-marketing-manager-france-verkada-field-marketing-manager-france-paris-340907",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "paid-social-analytics-manager-m-w-d-everdrop-gmbh-paid-social-analytics-manager-munchen-16",
+      "id": "director-of-product-marketing-neuralconcept-director-of-product-marketing-lausanne-69704",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "senior-social-media-manager-mensch-wppmedia-senior-social-media-manager-mensch-cologne-446",
+      "id": "product-marketing-growth-manager-6-month-contract-h-f-pysae-product-marketing-growth-manag",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "praktikum-newsletter-schreiben-medical-writing-content-marke-praktikum-newsletter-schreibe",
+      "id": "planning-strat-gique-social-media-stage-f-h-x-wundermanthomp-planning-strategique-social-m",
       "reason": "carried verification older than 0d"
     },
     {
@@ -1947,28 +1947,36 @@
   ],
   "excluded": [
     {
-      "id": "field-event-marketing-manager-apac-singapore-deepgram-172086",
+      "id": "affiliate-marketing-manager-latam-acceleration-partners-171572",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "affiliate-marketing-manager-latam-acceleration-partners-171572",
+      "id": "sr-product-marketing-engineer-m-f-d-keystone-photonics-sr-product-marketing-engineer-karls",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "praktikum-im-growth-management-m-w-d-werkia-praktikum-im-growth-management-berlin-66486",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "founders-associate-growth-marketing-praktikum-m-w-d-fix-solu-founders-associate-growth-mar",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 14,
+  "prev_jobicy_status_checked": 15,
   "counts": {
     "publishable": 500,
     "prev": 500,
-    "fresh": 28,
+    "fresh": 49,
     "carried": 0,
     "archived": 484,
-    "excluded": 2
+    "excluded": 4
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 139,
-      "fresh_success": 23
+      "eligible": 145,
+      "fresh_success": 24
     }
   },
   "publication_gate": {
@@ -1986,7 +1994,7 @@
     },
     "source_counts": {
       "jobicy": 396,
-      "arbeitnow": 876
+      "arbeitnow": 873
     }
   },
   "build_sha256_16": null,
@@ -1995,13 +2003,17 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 39,
-    "promoted": 2,
-    "folded": 2,
-    "dropped": 1,
+    "eligible": 40,
+    "promoted": 1,
+    "folded": 1,
+    "dropped": 2,
     "dropped_reasons": [
       {
         "jooble_id": "b099237b1f860878",
+        "reason": "original_http_404"
+      },
+      {
+        "jooble_id": "7054841154268882726",
         "reason": "original_http_404"
       }
     ],
@@ -2018,12 +2030,12 @@
     "status": "ok",
     "reason": null,
     "seed_rows": 655,
-    "folded": 648,
-    "skipped_duplicate": 6,
+    "folded": 649,
+    "skipped_duplicate": 5,
     "skipped_invalid": 0,
     "site": "marketing",
     "source_counts": {
-      "Bayt": 164,
+      "Bayt": 165,
       "Wuzzuf": 289,
       "Arbeitnow": 16,
       "Jobicy": 18,
@@ -2038,13 +2050,13 @@
     "skipped_irrelevant": 1,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 191,
+      "Full-time": 200,
       "Part-time": 7,
-      "Contract": 12,
-      "Internship": 29,
-      "Not stated": 439
+      "Contract": 13,
+      "Internship": 30,
+      "Not stated": 449
     },
     "capped_global": 0,
-    "capped_total": 178
+    "capped_total": 199
   }
 }
