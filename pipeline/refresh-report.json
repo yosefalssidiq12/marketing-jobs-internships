@@ -1,27 +1,51 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-28T18:19:59.986924+00:00",
+  "run_at": "2026-12-29T16:05:48.895916+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 35,
-    "bounded_content_check": 14
+    "jobicy_status_endpoint": 33,
+    "bounded_content_check": 7
   },
   "carried": [],
   "archived": [
     {
-      "id": "field-marketing-manager-france-verkada-field-marketing-manager-france-paris-340907",
+      "id": "junior-digital-marketing-manager-cyrus-digital-gmbh-junior-digital-marketing-manager-munic",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "director-of-product-marketing-neuralconcept-director-of-product-marketing-lausanne-69704",
+      "id": "performance-marketing-manager-m-w-d-cyrus-digital-gmbh-performance-marketing-manager-munic",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "product-marketing-growth-manager-6-month-contract-h-f-pysae-product-marketing-growth-manag",
+      "id": "junior-growth-marketing-manager-m-w-d-cyrus-digital-gmbh-junior-growth-marketing-manager-m",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "planning-strat-gique-social-media-stage-f-h-x-wundermanthomp-planning-strategique-social-m",
+      "id": "senior-creator-marketing-coordinator-m-w-d-gocomo-gmbh-senior-creator-marketing-coordinato",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "senior-creator-marketing-manager-m-w-d-gocomo-gmbh-senior-creator-marketing-manager-berlin",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "senior-performance-marketing-manager-m-w-d-lovebetter-gesell-senior-performance-marketing-",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "marketing-lead-brand-community-growth-m-w-d-blue-world-studi-marketing-lead-brand-communit",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "werkstudent-in-marketing-content-m-w-d-docunest-gmbh-werkstudentin-marketing-content-berli",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "stage-communication-marketing-3-lease-a-bike-stage-communication-marketing-3-paris-267345",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "performance-marketing-manager-all-genders-holidu-performance-marketing-manager-all-genders",
       "reason": "carried verification older than 0d"
     },
     {
@@ -174,6 +198,10 @@
     },
     {
       "id": "solar-energy-marketing-manager-ssc-881ecb98",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-specialist-digisay-b525c6b1",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
@@ -1761,10 +1789,6 @@
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "social-media-specialist-digisay-b31b6c16",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
       "id": "social-media-marketing-manager-in-mit-berufserfahrung-jenpix-9e07cdb4",
       "reason": "absent from fresh fetch and verification stale"
     },
@@ -1949,34 +1973,22 @@
     {
       "id": "affiliate-marketing-manager-latam-acceleration-partners-171572",
       "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "sr-product-marketing-engineer-m-f-d-keystone-photonics-sr-product-marketing-engineer-karls",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "praktikum-im-growth-management-m-w-d-werkia-praktikum-im-growth-management-berlin-66486",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "founders-associate-growth-marketing-praktikum-m-w-d-fix-solu-founders-associate-growth-mar",
-      "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 15,
+  "prev_jobicy_status_checked": 6,
   "counts": {
     "publishable": 500,
     "prev": 500,
-    "fresh": 49,
+    "fresh": 40,
     "carried": 0,
-    "archived": 484,
-    "excluded": 4
+    "archived": 490,
+    "excluded": 1
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 145,
-      "fresh_success": 24
+      "eligible": 154,
+      "fresh_success": 23
     }
   },
   "publication_gate": {
@@ -1993,8 +2005,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 396,
-      "arbeitnow": 873
+      "jobicy": 394,
+      "arbeitnow": 870
     }
   },
   "build_sha256_16": null,
@@ -2003,17 +2015,13 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 40,
+    "eligible": 41,
     "promoted": 1,
     "folded": 1,
-    "dropped": 2,
+    "dropped": 1,
     "dropped_reasons": [
       {
         "jooble_id": "b099237b1f860878",
-        "reason": "original_http_404"
-      },
-      {
-        "jooble_id": "7054841154268882726",
         "reason": "original_http_404"
       }
     ],
@@ -2050,13 +2058,13 @@
     "skipped_irrelevant": 1,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 200,
+      "Full-time": 199,
       "Part-time": 7,
-      "Contract": 13,
+      "Contract": 11,
       "Internship": 30,
-      "Not stated": 449
+      "Not stated": 443
     },
     "capped_global": 0,
-    "capped_total": 199
+    "capped_total": 190
   }
 }
