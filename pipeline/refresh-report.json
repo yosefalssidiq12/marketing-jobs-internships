@@ -1,51 +1,35 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-29T16:05:48.895916+00:00",
+  "run_at": "2026-12-30T15:40:21.037760+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 33,
-    "bounded_content_check": 7
+    "jobicy_status_endpoint": 31,
+    "bounded_content_check": 6
   },
   "carried": [],
   "archived": [
     {
-      "id": "junior-digital-marketing-manager-cyrus-digital-gmbh-junior-digital-marketing-manager-munic",
+      "id": "marketing-operations-alan-marketing-operations-paris-france-bordeaux-france-lyon-france-ma",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "performance-marketing-manager-m-w-d-cyrus-digital-gmbh-performance-marketing-manager-munic",
+      "id": "b2b-marketing-manager-in-d-w-m-spotmyenergy-gmbh-b2b-marketing-managerin-berlin-97008",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "junior-growth-marketing-manager-m-w-d-cyrus-digital-gmbh-junior-growth-marketing-manager-m",
+      "id": "werkstudent-m-w-d-seo-geo-content-im-e-commerce-shopwise-gmb-werkstudent-seo-geo-content-i",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "senior-creator-marketing-coordinator-m-w-d-gocomo-gmbh-senior-creator-marketing-coordinato",
+      "id": "junior-marketing-manager-m-w-d-silvernova-gmbh-junior-marketing-manager-munich-304228",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "senior-creator-marketing-manager-m-w-d-gocomo-gmbh-senior-creator-marketing-manager-berlin",
+      "id": "growth-manager-cint-growth-manager-berlin-159688",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "senior-performance-marketing-manager-m-w-d-lovebetter-gesell-senior-performance-marketing-",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "marketing-lead-brand-community-growth-m-w-d-blue-world-studi-marketing-lead-brand-communit",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "werkstudent-in-marketing-content-m-w-d-docunest-gmbh-werkstudentin-marketing-content-berli",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "stage-communication-marketing-3-lease-a-bike-stage-communication-marketing-3-paris-267345",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "performance-marketing-manager-all-genders-holidu-performance-marketing-manager-all-genders",
+      "id": "marketing-manager-m-w-d-opus-one-recruitment-gmbh-marketing-manager-munich-103483",
       "reason": "carried verification older than 0d"
     },
     {
@@ -1971,23 +1955,39 @@
   ],
   "excluded": [
     {
+      "id": "sr-technical-marketing-manager-alliances-competitive-strateg-173307",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "affiliate-marketing-manager-latam-acceleration-partners-171572",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "werkstudent-m-w-d-business-development-management-marketing--werkstudent-business-developm",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "senior-business-data-scientist-marketing-commercial-effectiv-senior-business-data-scientis",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "manager-business-data-scientist-marketing-commercial-effecti-manager-business-data-scienti",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 6,
+  "prev_jobicy_status_checked": 5,
   "counts": {
     "publishable": 500,
     "prev": 500,
-    "fresh": 40,
+    "fresh": 37,
     "carried": 0,
-    "archived": 490,
-    "excluded": 1
+    "archived": 486,
+    "excluded": 5
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 154,
+      "eligible": 165,
       "fresh_success": 23
     }
   },
@@ -2005,8 +2005,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 394,
-      "arbeitnow": 870
+      "jobicy": 398,
+      "arbeitnow": 882
     }
   },
   "build_sha256_16": null,
@@ -2015,9 +2015,9 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 41,
-    "promoted": 1,
-    "folded": 1,
+    "eligible": 73,
+    "promoted": 2,
+    "folded": 2,
     "dropped": 1,
     "dropped_reasons": [
       {
@@ -2038,12 +2038,12 @@
     "status": "ok",
     "reason": null,
     "seed_rows": 655,
-    "folded": 649,
-    "skipped_duplicate": 5,
+    "folded": 648,
+    "skipped_duplicate": 6,
     "skipped_invalid": 0,
     "site": "marketing",
     "source_counts": {
-      "Bayt": 165,
+      "Bayt": 164,
       "Wuzzuf": 289,
       "Arbeitnow": 16,
       "Jobicy": 18,
@@ -2058,13 +2058,13 @@
     "skipped_irrelevant": 1,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 199,
+      "Full-time": 197,
       "Part-time": 7,
-      "Contract": 11,
+      "Contract": 12,
       "Internship": 30,
-      "Not stated": 443
+      "Not stated": 441
     },
     "capped_global": 0,
-    "capped_total": 190
+    "capped_total": 187
   }
 }
