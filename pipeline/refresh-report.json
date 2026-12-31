@@ -1,35 +1,35 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-30T15:40:21.037760+00:00",
+  "run_at": "2026-12-31T15:53:23.308046+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 31,
-    "bounded_content_check": 6
+    "jobicy_status_endpoint": 24,
+    "bounded_content_check": 15
   },
   "carried": [],
   "archived": [
     {
-      "id": "marketing-operations-alan-marketing-operations-paris-france-bordeaux-france-lyon-france-ma",
+      "id": "werkstudent-in-m-w-d-content-creation-marketing-pato-pickleb-werkstudentin-content-creatio",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "b2b-marketing-manager-in-d-w-m-spotmyenergy-gmbh-b2b-marketing-managerin-berlin-97008",
+      "id": "studentische-assistenz-der-gesch-ftsf-hrung-m-w-d-marketing--studentische-assistenz-der-ge",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "werkstudent-m-w-d-seo-geo-content-im-e-commerce-shopwise-gmb-werkstudent-seo-geo-content-i",
+      "id": "senior-account-based-marketing-abm-manager-fieldguide-remote-senior-account-based-marketin",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "junior-marketing-manager-m-w-d-silvernova-gmbh-junior-marketing-manager-munich-304228",
+      "id": "influencer-manager-influencer-marketing-france-viralnation-influencer-manager-influencer-m",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "growth-manager-cint-growth-manager-berlin-159688",
+      "id": "account-manager-influencer-marketing-france-viralnation-account-manager-influencer-marketi",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "marketing-manager-m-w-d-opus-one-recruitment-gmbh-marketing-manager-munich-103483",
+      "id": "brand-content-manager-fashion-accessories-h-f-l3m-brand-content-manager-fashion-accessorie",
       "reason": "carried verification older than 0d"
     },
     {
@@ -182,10 +182,6 @@
     },
     {
       "id": "solar-energy-marketing-manager-ssc-881ecb98",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "social-media-specialist-digisay-b525c6b1",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
@@ -1050,6 +1046,10 @@
     },
     {
       "id": "social-media-specialist-education-financial-markets-wuzzuf-8e9c824b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "social-media-specialist-digisay-b31b6c16",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
@@ -1955,6 +1955,10 @@
   ],
   "excluded": [
     {
+      "id": "director-of-product-marketing-proof-173479",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "sr-technical-marketing-manager-alliances-competitive-strateg-173307",
       "reason": "relevance_duties_unconfirmed"
     },
@@ -1963,32 +1967,24 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "werkstudent-m-w-d-business-development-management-marketing--werkstudent-business-developm",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "senior-business-data-scientist-marketing-commercial-effectiv-senior-business-data-scientis",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "manager-business-data-scientist-marketing-commercial-effecti-manager-business-data-scienti",
+      "id": "chief-of-staff-to-cmo-m-w-d-rosental-organics-gmbh-chief-of-staff-to-cmo-berlin-9579",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 5,
+  "prev_jobicy_status_checked": 7,
   "counts": {
     "publishable": 500,
     "prev": 500,
-    "fresh": 37,
+    "fresh": 39,
     "carried": 0,
     "archived": 486,
-    "excluded": 5
+    "excluded": 4
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 165,
-      "fresh_success": 23
+      "eligible": 170,
+      "fresh_success": 24
     }
   },
   "publication_gate": {
@@ -2005,8 +2001,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 398,
-      "arbeitnow": 882
+      "jobicy": 394,
+      "arbeitnow": 866
     }
   },
   "build_sha256_16": null,
@@ -2015,7 +2011,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 73,
+    "eligible": 72,
     "promoted": 2,
     "folded": 2,
     "dropped": 1,
@@ -2058,13 +2054,13 @@
     "skipped_irrelevant": 1,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 197,
+      "Full-time": 198,
       "Part-time": 7,
-      "Contract": 12,
-      "Internship": 30,
+      "Contract": 11,
+      "Internship": 32,
       "Not stated": 441
     },
     "capped_global": 0,
-    "capped_total": 187
+    "capped_total": 189
   }
 }
