@@ -1,35 +1,71 @@
 {
   "site": "marketing",
-  "run_at": "2026-12-31T15:53:23.308046+00:00",
+  "run_at": "2027-01-01T16:13:50.848042+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 24,
-    "bounded_content_check": 15
+    "bounded_content_check": 6
   },
   "carried": [],
   "archived": [
     {
-      "id": "werkstudent-in-m-w-d-content-creation-marketing-pato-pickleb-werkstudentin-content-creatio",
+      "id": "marketing-manager-m-f-d-berlin-voyfai-marketing-manager-berlin-munzstrasse-21-2-etage-1017",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "studentische-assistenz-der-gesch-ftsf-hrung-m-w-d-marketing--studentische-assistenz-der-ge",
+      "id": "senior-performance-marketing-media-buying-paid-social-manage-senior-performance-marketing-",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "senior-account-based-marketing-abm-manager-fieldguide-remote-senior-account-based-marketin",
+      "id": "senior-crm-manager-klaviyo-automation-e-mail-marketing-manag-senior-crm-manager-klaviyo-au",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "influencer-manager-influencer-marketing-france-viralnation-influencer-manager-influencer-m",
+      "id": "product-marketing-manager-enterprise-hcompany-product-marketing-manager-enterprise-paris-4",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "account-manager-influencer-marketing-france-viralnation-account-manager-influencer-marketi",
+      "id": "senior-field-marketing-manager-southern-europe-mistral-ai-senior-field-marketing-manager-s",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "brand-content-manager-fashion-accessories-h-f-l3m-brand-content-manager-fashion-accessorie",
+      "id": "associate-manager-influencer-marketing-jobgether-associate-manager-influencer-marketing-fr",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "content-creator-social-media-manager-m-w-d-eversion-technolo-content-creator-social-media-",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "online-marketing-manager-m-w-d-eversion-technologies-gmbh-online-marketing-manager-konstan",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "social-media-manager-videograf-m-w-d-vollzeit-ekin-immobilie-social-media-manager-videogra",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "senior-brand-strategist-m-w-d-jobgether-senior-brand-strategist-germany-316224",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "graphic-design-intern-unpaid-saas-branding-marketing-fully-r-graphic-design-intern-unpaid-",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "vp-marketing-m-f-d-go-to-market-b2b-brand-yoummday-vp-marketing-go-to-market-b2b-brand-mun",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "praktikant-in-brand-product-marketing-m-w-d-amperecloud-gmbh-praktikantin-brand-product-ma",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "senior-manager-paid-social-quince-senior-manager-paid-social-489777",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "field-marketing-manager-artemis-remote-field-marketing-manager-495319",
       "reason": "carried verification older than 0d"
     },
     {
@@ -1049,10 +1085,6 @@
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "social-media-specialist-digisay-b31b6c16",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
       "id": "social-media-specialist-confidential-d6982ce5",
       "reason": "absent from fresh fetch and verification stale"
     },
@@ -1757,6 +1789,10 @@
       "reason": "absent from fresh fetch and verification stale"
     },
     {
+      "id": "social-media-specialist-digisay-b31b6c16",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
       "id": "werkstudent-m-w-d-im-brand-management-und-social-media-marke-80085603",
       "reason": "absent from fresh fetch and verification stale"
     },
@@ -1955,36 +1991,28 @@
   ],
   "excluded": [
     {
-      "id": "director-of-product-marketing-proof-173479",
+      "id": "partner-growth-manager-affiliate-marketing-fluency-in-portug-174029",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "sr-technical-marketing-manager-alliances-competitive-strateg-173307",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "affiliate-marketing-manager-latam-acceleration-partners-171572",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "chief-of-staff-to-cmo-m-w-d-rosental-organics-gmbh-chief-of-staff-to-cmo-berlin-9579",
+      "id": "senior-growth-manager-demand-liftoff-174190",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 7,
+  "prev_jobicy_status_checked": 5,
   "counts": {
     "publishable": 500,
     "prev": 500,
-    "fresh": 39,
+    "fresh": 30,
     "carried": 0,
-    "archived": 486,
-    "excluded": 4
+    "archived": 495,
+    "excluded": 2
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 170,
-      "fresh_success": 24
+      "eligible": 181,
+      "fresh_success": 18
     }
   },
   "publication_gate": {
@@ -2001,8 +2029,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 394,
-      "arbeitnow": 866
+      "jobicy": 391,
+      "arbeitnow": 875
     }
   },
   "build_sha256_16": null,
@@ -2011,7 +2039,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 72,
+    "eligible": 73,
     "promoted": 2,
     "folded": 2,
     "dropped": 1,
@@ -2054,13 +2082,13 @@
     "skipped_irrelevant": 1,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 198,
-      "Part-time": 7,
+      "Full-time": 194,
+      "Part-time": 8,
       "Contract": 11,
-      "Internship": 32,
-      "Not stated": 441
+      "Internship": 29,
+      "Not stated": 438
     },
     "capped_global": 0,
-    "capped_total": 189
+    "capped_total": 180
   }
 }
